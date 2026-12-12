@@ -1,15 +1,16 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "versionName": "2.1.1",
-  "versionCode": 2026121202,
-  "tagName": "v2.1.1",
-  "title": "米柚工具箱 2.1.1 正式版",
+  "versionName": "2.1.2",
+  "versionCode": 2026121203,
+  "tagName": "v2.1.2",
+  "title": "米柚工具箱 2.1.2 正式版",
   "changelog": [
     "米柚工具箱 2.0 正式版更新。本次更新对上个版本存在的问题进行了修复，同时还对软件进行了第一轮优化工作。如果您在使用中遇到任何问题，欢迎前往「设置→帮助与反馈」提交反馈~",
     "优化 下线实用工具「倒数日」",
     "优化 下拉菜单与底部弹窗的显示与动画效果（感谢@HaoZai000的开源项目NexioUI）",
     "优化 「预测性返回动画」开关现在对下拉菜单与底部弹窗同样生效",
+	  "优化 下载与更新软件时的使用体验",
     "修复 关闭「高级材质」或在安卓低版本的设备上，下拉菜单背景显示为直角矩形的问题",
     "修复 部分场景下下拉菜单面板的模糊丢失、渲染错位的问题",
     "修复 平板端「小米安全中心」一直停留在「正在读取设备信息 / 检测中」、无法给出维护状态的问题",
@@ -19,12 +20,12 @@
   "publishedAt": "2026-12-12",
   "downloads": {
     "github": {
-      "releaseUrl": "https://github.com/Shallow-Y/HyperIntervals-Release/releases/tag/v2.1.1",
-      "apkUrl": "https://github.com/Shallow-Y/HyperIntervals-Release/releases/download/v2.1.1/app-release.apk"
+      "releaseUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/tag/v2.1.2",
+      "apkUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/download/v2.1.2/app-release.apk"
     },
     "gitee": {
-      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/tag/v2.1.1",
-      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/download/v2.1.1/app-release.apk"
+      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/tag/v2.1.2",
+      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/download/v2.1.2/app-release.apk"
     }
   }
 }
