@@ -1,120 +1,30 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "versionName": "2.1.0",
-  "versionCode": 2026120701,
-  "tagName": "v2.1.0",
-  "title": "米柚工具箱 2.0 正式版",
+  "versionName": "2.1.1",
+  "versionCode": 2026121202,
+  "tagName": "v2.1.1",
+  "title": "米柚工具箱 2.1.1 正式版",
   "changelog": [
-    "米柚工具箱 2.0 正式版更新。本次为大版本升级，HyperIntervals 正式更名为「米柚工具箱」，带来全新的品牌视觉、首页与导航、桌面小部件及多语言支持。升级前建议先备份重要数据，如您在使用中遇到任何问题，欢迎前往「设置→帮助与反馈」提交反馈~",
-    "▍全新品牌",
-    "新增 应用正式更名为「米柚工具箱」，应用名、下载目录与安装包命名同步更新",
-    "优化 全局品牌焕新，品牌橙贯穿主色与容器色，玻璃质感图标覆盖全部工具与设置入口，深色模式下层次更分明",
-    "▍全新首页",
-    "新增 「我的设备」信息卡，机型、系统版本、处理器与触控 IC 一屏掌握",
-    "新增 内存与存储卡，以环形占比直观呈现运行内存与存储空间的占用情况",
-    "新增 实时状态卡，实时显示电量、充电状态、电池温度与系统运行时长",
-    "新增 快捷工具卡，首排自动记录最近使用，其余槽位可自由添加常用工具",
-    "▍全新导航",
-    "新增 底栏右侧独立设置按钮，任意页面一键进入设置",
-    "优化 一级页精简为「首页 / 小工具」两页，左右滑动切换，找功能的路更短",
-    "优化 平板端改用侧边导航栏，大屏操作更顺手；小工具页重新分组，娱乐、实用与更多工具分类更清晰",
-    "▍桌面小部件",
-    "新增 桌面小部件「电池数据」，提供 4×2 与 2×2 两种规格，支持一键添加到桌面",
-    "新增 4×2 最多展示 15 项数据，2×2 精选 6 项核心数据，字段可自由增减与排序",
-    "新增 小部件外观支持跟随系统、浅色、深色三种模式，文字大小可调，多个小部件可分别配置",
-    "新增 小部件新增「快充功率」字段，充电时显示充电器上报的功率上限",
-    "优化 小部件每 30 分钟自动刷新，打开应用时同步补刷，读数更及时",
-    "▍小米安全中心",
-    "新增 「小米安全中心」，集中查看当前设备维护情况、EOL 终止支持与 AER 产品支持",
-    "新增 手机备份管理，查看并管理系统备份 App 生成的备份文件；新增安全设置页，常用系统安全入口一站直达",
-    "▍更多新工具",
-    "新增 「OTA 镜像提取」工具，粘贴卡刷包直链即可按分区提取系统镜像，只下载勾选的分区，不必整包下载",
-    "新增 实用工具「气密性测试」，通过气压传感器绘制实时曲线，直观查看机身密封性",
-    "新增 日志包应用内浏览，像文件管理器一样逐级查看，文本文件支持分页预览与全文搜索",
-    "优化 日志分析器，到点必出结论，长日志不再无限等待，「分析中」与「未检测到」明确区分",
-    "新增 实用工具「快手无水印下载」，粘贴分享链接或整段分享文本即可解析并下载无水印视频与图集",
-    "新增 抖音无水印下载支持实况图片，静态图与实况视频一并保存到下载目录",
-    "新增 抖音、快手无水印下载的历史解析记录，可从顶栏随时回看，再次解析直接读取缓存、无需等待",
-    "新增 「电池数据」页显示快充档位，读取系统快充广播，展示档位、功率上限与是否为车载充电",
-    "优化 「电池数据」页网格改为错开排布，卡片间距一致，单个卡片较高时不再留下大片空白",
-    "修复 部分机型（如小米 13 Ultra）当前容量显示为个位数：CHARGE_COUNTER 按实际刻度换算",
-    "▍多语言",
-    "新增 应用内多语言支持，首次启动可选择语言，也可在「设置→语言」随时切换",
-    "优化 全应用界面、更新日志与隐私文档均提供简体中文与 English",
-    "▍隐私与安全",
-    "新增 全新首次启动引导，选择语言并阅读同意《用户协议》《隐私政策》后开始使用",
-    "新增 隐私设置页，集中查看权限使用情况，支持一键撤回同意",
-    "新增 缓存管理页，分类查看并清理应用缓存，释放存储空间",
-    "优化 《用户协议》与《隐私政策》更新，明确数据收集范围与第三方 SDK 说明；未同意隐私政策前不初始化任何统计与广告服务",
-    "▍更新与公告",
-    "新增 Beta 更新通道开关，开启后可同时接收稳定版与 Beta 版推送，切换后立即重新检查更新",
-    "新增 更新日志支持配图，重要更新一目了然；新增「历史更新日志」入口，可随时回看往期版本",
-    "优化 应用更新页的更新日志改为每段一张卡片、大标题写在卡片内，配图可挂在标题下方",
-    "修复 更新日志配图以分段标题为锚点时不显示的问题",
-    "▍性能与稳定性",
-    "新增 二级页转场以及页面内弹窗支持背景部分的高斯模糊压暗效果",
-    "优化 柔光玻璃材质扩展至弹窗、底栏与更多二级页，界面过渡更自然",
-    "优化 二级页转场动画，进入与退出更跟手",
-    "优化 模糊渲染性能，修复部分场景下背景模糊整层重绘导致的掉帧",
-    "优化 应用启动速度与内存占用",
-    "修复 部分场景下弹窗模糊采样异常的问题",
-    "修复 深色模式下部分卡片文字对比度不足的问题",
-    "修复 平板端平行视界下部分页面显示异常的问题"
+    "米柚工具箱 2.0 正式版更新。本次更新对上个版本存在的问题进行了修复，同时还对软件进行了第一轮优化工作。如果您在使用中遇到任何问题，欢迎前往「设置→帮助与反馈」提交反馈~",
+    "优化 下线实用工具「倒数日」",
+    "优化 下拉菜单与底部弹窗的显示与动画效果（感谢@HaoZai000的开源项目NexioUI）",
+    "优化 「预测性返回动画」开关现在对下拉菜单与底部弹窗同样生效",
+    "修复 关闭「高级材质」或在安卓低版本的设备上，下拉菜单背景显示为直角矩形的问题",
+    "修复 部分场景下下拉菜单面板的模糊丢失、渲染错位的问题",
+    "修复 平板端「小米安全中心」一直停留在「正在读取设备信息 / 检测中」、无法给出维护状态的问题",
+    "修复 平板端小部件自定义页底部弹窗存在遮挡预览框的问题",
+    "修复 部分场景下显示背景模糊时文本内容缺失的问题"
   ],
-  "changelogImages": [
-    {
-      "url": "https://gitee.com/shallow-y/hyper-intervals-release/raw/master/changelog/v2.1.0/MIUIToolkit.webp",
-      "after": 1,
-      "caption": "",
-      "captionEn": ""
-    },
-    {
-      "url": "https://gitee.com/shallow-y/hyper-intervals-release/raw/master/changelog/v2.1.0/NEW_Home.webp",
-      "after": 4,
-      "caption": "",
-      "captionEn": ""
-    },
-    {
-      "url": "https://gitee.com/shallow-y/hyper-intervals-release/raw/master/changelog/v2.1.0/NEW_Navi.webp",
-      "after": 9,
-      "caption": "",
-      "captionEn": ""
-    },
-    {
-      "url": "https://gitee.com/shallow-y/hyper-intervals-release/raw/master/changelog/v2.1.0/NEW_Widget.webp",
-      "after": 13,
-      "caption": "",
-      "captionEn": ""
-    },
-    {
-      "url": "https://gitee.com/shallow-y/hyper-intervals-release/raw/master/changelog/v2.1.0/XiaomiSec.webp",
-      "after": 19,
-      "caption": "",
-      "captionEn": ""
-    },
-    {
-      "url": "https://gitee.com/shallow-y/hyper-intervals-release/raw/master/changelog/v2.1.0/NEW_Tools.webp",
-      "after": 22,
-      "caption": "",
-      "captionEn": ""
-    },
-    {
-      "url": "https://gitee.com/shallow-y/hyper-intervals-release/raw/master/changelog/v26.11.Beta2/language.webp",
-      "after": 33,
-      "caption": "",
-      "captionEn": ""
-    }
-  ],
-  "publishedAt": "2026-12-07",
+  "publishedAt": "2026-12-12",
   "downloads": {
     "github": {
-      "releaseUrl": "https://github.com/Shallow-Y/HyperIntervals-Release/releases/tag/v2.1.0",
-      "apkUrl": "https://github.com/Shallow-Y/HyperIntervals-Release/releases/download/v2.1.0/app-release.apk"
+      "releaseUrl": "https://github.com/Shallow-Y/HyperIntervals-Release/releases/tag/v2.1.1",
+      "apkUrl": "https://github.com/Shallow-Y/HyperIntervals-Release/releases/download/v2.1.1/app-release.apk"
     },
     "gitee": {
-      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/tag/v2.1.0",
-      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/download/v2.1.0/app-release.apk"
+      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/tag/v2.1.1",
+      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/download/v2.1.1/app-release.apk"
     }
   }
 }
