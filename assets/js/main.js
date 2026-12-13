@@ -1,286 +1,176 @@
-/* HyperIntervals site logic — vanilla JS, no build step */
-"use strict";
+/* 米柚工具箱 · MIUI Toolkit — 站点逻辑（原生 JS，无构建步骤） */
+(function () {
+  "use strict";
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const CAT = { hardware: "硬件检测", system: "系统维护", install: "下载安装", fun: "娱乐实用" };
 
-const $ = (sel) => document.querySelector(sel);
-
-/* ---------- theme (默认浅色，localStorage 记忆) ---------- */
-const themeMeta = document.querySelector('meta[name="theme-color"]');
-function applyTheme(t) {
-  document.documentElement.dataset.theme = t;
-  localStorage.setItem("hi-theme", t);
-  if (themeMeta) themeMeta.content = t === "dark" ? "#0b0e14" : "#f5f6fa";
-}
-$("#themeToggle").addEventListener("click", () => {
-  applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
-});
-
-/* ---------- nav ---------- */
-const nav = $("#nav");
-addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 8), { passive: true });
-
-const navToggle = $("#navToggle");
-const navLinks = $("#navLinks");
-navToggle.addEventListener("click", () => {
-  const open = navLinks.classList.toggle("open");
-  navToggle.setAttribute("aria-expanded", String(open));
-});
-navLinks.addEventListener("click", (e) => {
-  if (e.target.tagName === "A") navLinks.classList.remove("open");
-});
-
-/* ---------- reveal on scroll ---------- */
-const io = new IntersectionObserver(
-  (entries) => entries.forEach((en) => en.isIntersecting && en.target.classList.add("in")),
-  { threshold: 0.12 }
-);
-document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
-
-/* ---------- helpers ---------- */
-const fmtMonth = (v) => {
-  if (!v) return "—";
-  const m = String(v).match(/^(\d{4})-(\d{2})/);
-  return m ? `${m[1]}-${m[2]}` : v;
-};
-const esc = (s) =>
-  String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-
-async function loadJson(path) {
-  const res = await fetch(path, { cache: "no-cache" });
-  if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
-  return res.json();
-}
-
-/* ---------- device data ---------- */
-const state = { src: "aer", brand: "全部", query: "", data: null };
-const SRC_TITLES = { aer: "AER 认证", productSupport: "手机支持", iotSupport: "IoT 支持" };
-// 各分类对应的小米官方页面
-const OFFICIAL_URLS = {
-  aer: "https://trust.mi.com/zh-CN/misrc/updates/phone?tab=aerdata",
-  productSupport: "https://trust.mi.com/misrc/updates/detail?tab=phone",
-  iotSupport: "https://trust.mi.com/misrc/updates/detail?tab=iot",
-};
-const MAX_CARDS = 5;
-
-function renderStats(d) {
-  const map = { productSupport: d.productSupport, aer: d.aer, iotSupport: d.iotSupport, eol: d.eol };
-  document.querySelectorAll(".stat b").forEach((b) => {
-    const list = map[b.dataset.key] || [];
-    b.textContent = list.length;
-  });
-  $("#statsTime").textContent = d.generatedAt ? `数据生成时间：${d.generatedAt}` : "";
-  const total = (d.productSupport?.length || 0) + (d.aer?.length || 0) + (d.iotSupport?.length || 0) + (d.eol?.length || 0);
-  $("#heroMeta").textContent = total ? `已收录 ${total} 条设备维护记录` : "";
-}
-
-function currentList() {
-  if (!state.data) return [];
-  const list = state.data[state.src] || [];
-  const q = state.query.trim().toLowerCase();
-  return list
-    .filter((it) => {
-      // IoT 支持按数据源自带的设备类型（可穿戴 / 路由器 …）筛选，其余按品牌
-      const key = state.src === "iotSupport" ? it.deviceType : it.brand;
-      if (state.brand !== "全部" && key !== state.brand) return false;
-      if (q && !String(it.name).toLowerCase().includes(q)) return false;
-      return true;
-    })
-    // 按发布日期倒序，取最近的若干条
-    .sort((a, b) => String(b.releaseDate || "").localeCompare(String(a.releaseDate || "")));
-}
-
-let chipsExpanded = false;
-const CHIP_LIMIT = 4; // 默认显示「全部 + 4 个分类」共 5 个，其余点「更多」展开
-
-function renderBrands() {
-  const wrap = $("#brandChips");
-  const list = (state.data && state.data[state.src]) || [];
-  let keys;
-  if (state.src === "iotSupport") {
-    // 设备类型按条目数量从多到少排列，常用的品类排在前面
-    const counts = new Map();
-    list.forEach((it) => {
-      if (it.deviceType) counts.set(it.deviceType, (counts.get(it.deviceType) || 0) + 1);
-    });
-    keys = [...counts.entries()].sort((a, b) => b[1] - a[1]).map((e) => e[0]);
-  } else {
-    keys = [...new Set(list.map((it) => it.brand).filter(Boolean))];
-  }
-
-  const all = ["全部", ...keys];
-  const collapsible = all.length > CHIP_LIMIT + 1;
-  let shown = chipsExpanded || !collapsible ? all : all.slice(0, CHIP_LIMIT + 1);
-  // 收起状态下如果选中的分类被藏起来了，补在最前面，避免「筛选生效但看不到标签」
-  if (!chipsExpanded && state.brand !== "全部" && !shown.includes(state.brand)) {
-    shown = [...shown, state.brand];
-  }
-
-  wrap.innerHTML =
-    shown
-      .map((b) => `<button class="chip${b === state.brand ? " active" : ""}" data-brand="${esc(b)}">${esc(b)}</button>`)
-      .join("") +
-    (collapsible
-      ? `<button class="chip chip-more" data-more="1">${chipsExpanded ? "收起" : "更多"}</button>`
-      : "");
-}
-
-function badgeFor(it) {
-  return it.active
-    ? `<span class="badge ok">维护中</span>`
-    : `<span class="badge warn">更新终止</span>`;
-}
-
-function cardHtml(it) {
-  const rows = [];
-  const push = (label, val, full) => {
-    if (val) rows.push(`<div class="${full ? "full" : ""}"><b>${esc(val)}</b><span>${label}</span></div>`);
+  /* ---------- theme ---------- */
+  const root = document.documentElement;
+  root.classList.add("js");
+  const setTheme = (t) => {
+    root.dataset.theme = t;
+    try { localStorage.setItem("mt-theme", t); } catch (e) {}
+    const meta = $('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", t === "dark" ? "#0c0e13" : "#fff7f0");
   };
-  push("发布日期", it.releaseDate);
-  push("更新终止", fmtMonth(it.updateEndDate || it.date));
-  push("初始系统", it.initialOs);
-  push("后续系统", it.futureOs);
-  push("更新频率", it.updateFrequency);
-  push("设备类型", it.deviceType, true);
-  return `<div class="card">
-    <div class="card-top">
-      <div><div class="card-brand">${esc(it.brand || "")}</div><div class="card-name">${esc(it.name)}</div></div>
-      ${badgeFor(it)}
-    </div>
-    <div class="card-rows">${rows.join("") || `<div class="full"><b>—</b><span>暂无详情</span></div>`}</div>
-  </div>`;
-}
+  const themeBtn = $("#themeToggle");
+  if (themeBtn) themeBtn.addEventListener("click", () => setTheme(root.dataset.theme === "dark" ? "light" : "dark"));
 
-function renderCards() {
-  const list = currentList();
-  const slice = list.slice(0, MAX_CARDS);
-  $("#cards").innerHTML = slice.map(cardHtml).join("");
-  $("#empty").hidden = list.length > 0;
-  const label = `${SRC_TITLES[state.src]}${state.query ? ` · 搜索“${state.query}”` : ""}`;
-  $("#qCount").textContent = state.data
-    ? `${label} · 共 ${list.length} 项${list.length > MAX_CARDS ? `，显示最近 ${MAX_CARDS} 条` : ""}`
-    : "加载中…";
-}
-
-$("#srcTabs").addEventListener("click", (e) => {
-  const btn = e.target.closest(".qtab");
-  if (!btn) return;
-  document.querySelectorAll("#srcTabs .qtab").forEach((t) => t.classList.toggle("active", t === btn));
-  state.src = btn.dataset.src;
-  state.brand = "全部";
-  chipsExpanded = false;
-  $("#officialLink").href = OFFICIAL_URLS[state.src] || "#";
-  renderBrands();
-  renderCards();
-});
-
-$("#brandChips").addEventListener("click", (e) => {
-  const btn = e.target.closest(".chip");
-  if (!btn) return;
-  // 「更多 / 收起」只切换分类显示，不改变当前筛选
-  if (btn.dataset.more) {
-    chipsExpanded = !chipsExpanded;
-    renderBrands();
-    return;
+  /* ---------- nav ---------- */
+  const navToggle = $("#navToggle"), navLinks = $("#navLinks");
+  if (navToggle && navLinks) {
+    navToggle.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", String(open));
+    });
+    $$("#navLinks a").forEach((a) => a.addEventListener("click", () => navLinks.classList.remove("open")));
   }
-  state.brand = btn.dataset.brand;
-  renderBrands();
-  renderCards();
-});
 
-let debounce;
-$("#q").addEventListener("input", (e) => {
-  clearTimeout(debounce);
-  debounce = setTimeout(() => {
-    state.query = e.target.value;
-    renderCards();
-  }, 180);
-});
+  /* ---------- reveal ---------- */
+  const io = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: 0.08, rootMargin: "0px 0px -6% 0px" }) : null;
+  const observeReveal = () => $$(".reveal").forEach((el) => (io ? io.observe(el) : el.classList.add("in")));
+  observeReveal();
+  const yearEl = $("#year"); if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-/* ---------- changelog ---------- */
-const releases = {};
+  /* ---------- tools ---------- */
+  const TOOLS = [
+    { n: "硬件信息", c: "hardware", i: "📱", d: "机型、系统、屏幕与触控 IC、内存存储一览" },
+    { n: "电池健康", c: "hardware", i: "🔋", d: "电池容量、循环次数与历史记录" },
+    { n: "充电数据", c: "hardware", i: "⚡", d: "实时电量、充电功率与快充档位" },
+    { n: "电池信息", c: "hardware", i: "🔌", d: "电池规格与健康度详情" },
+    { n: "屏幕供应商", c: "hardware", i: "🖥️", d: "面板供应商与显示信息检测" },
+    { n: "内存与存储", c: "hardware", i: "💾", d: "运行内存与存储空间占用" },
+    { n: "LPDDR 检测", c: "hardware", i: "🧠", d: "内存颗粒规格与检测" },
+    { n: "关机原因", c: "hardware", i: "⏻", d: "读取上次关机 / 异常原因" },
+    { n: "设备信息", c: "hardware", i: "📋", d: "设备软硬件信息汇总核对" },
+    { n: "系统属性", c: "system", i: "⚙️", d: "系统属性快照与对比" },
+    { n: "系统更新包查询", c: "system", i: "🔎", d: "查询机型可用的系统更新包" },
+    { n: "OTA 镜像提取", c: "system", i: "📦", d: "按分区从卡刷包提取镜像，无需整包下载" },
+    { n: "禁用系统更新", c: "system", i: "🚫", d: "屏蔽系统更新，保持当前版本" },
+    { n: "备份管理", c: "system", i: "🗄️", d: "MIUI 备份与恢复管理" },
+    { n: "小米安全中心", c: "system", i: "🛡️", d: "查看设备维护、EOL 与 AER 支持" },
+    { n: "快捷功能", c: "system", i: "🧭", d: "常用系统快捷入口集合" },
+    { n: "APK 安装器", c: "install", i: "📲", d: "系统 / Shizuku 静默安装，支持 .apks" },
+    { n: "已安装应用管理", c: "install", i: "🗂️", d: "导出、分享安装包与应用管理" },
+    { n: "抖音无水印下载", c: "install", i: "🎬", d: "视频、图集、实况与音乐解析下载" },
+    { n: "快手无水印下载", c: "install", i: "📹", d: "无水印视频与图集下载" },
+    { n: "Shizuku 专区", c: "install", i: "🐚", d: "免 Root 系统级调用工具集" },
+    { n: "音效盒", c: "fun", i: "🔊", d: "鸡音盒、雷音盒等云端热更新音效" },
+    { n: "今日人品", c: "fun", i: "🎲", d: "每日一测的趣味娱乐" },
+    { n: "手上跳蛋", c: "fun", i: "🎮", d: "趣味互动小玩意" },
+    { n: "悬浮时间", c: "fun", i: "⏱️", d: "悬浮窗显秒与实时通知" },
+    { n: "气密性测试", c: "fun", i: "🫧", d: "气压传感器实时曲线看密封性" },
+  ];
+  const toolState = { cat: "all", q: "" };
+  function countBy(cat) { return cat === "all" ? TOOLS.length : TOOLS.filter((t) => t.c === cat).length; }
+  function fillCounts() {
+    $$("[data-count]").forEach((el) => { const c = el.getAttribute("data-count"); el.textContent = countBy(c); });
+    const tc = $("#toolCount"); if (tc) tc.textContent = TOOLS.length;
+  }
+  function renderTicker() {
+    const tr = $("#tickerTrack"); if (!tr) return;
+    const names = TOOLS.map((t) => t.n);
+    const one = names.map((n) => '<span>' + esc(n) + "</span>").join("");
+    tr.innerHTML = one + one; // 复制一份用于无缝滚动
+  }
+  function renderTools() {
+    const grid = $("#toolGrid"); if (!grid) return;
+    const q = toolState.q.trim().toLowerCase();
+    const list = TOOLS.filter((t) => {
+      if (toolState.cat !== "all" && t.c !== toolState.cat) return false;
+      if (!q) return true;
+      return (t.n + " " + t.d).toLowerCase().includes(q);
+    });
+    grid.innerHTML = list.map((t) =>
+      '<article class="tool-card" data-cat="' + t.c + '">' +
+      '<div class="tool-ico">' + t.i + "</div>" +
+      "<h4>" + esc(t.n) + "</h4><p>" + esc(t.d) + "</p>" +
+      '<span class="tool-cat">' + CAT[t.c] + "</span></article>"
+    ).join("");
+    const empty = $("#toolEmpty"); if (empty) empty.hidden = list.length > 0;
+  }
+  function bindTools() {
+    const tabs = $("#toolTabs");
+    if (tabs) tabs.addEventListener("click", (e) => {
+      const b = e.target.closest(".tab"); if (!b) return;
+      $$(".tab", tabs).forEach((t) => t.classList.toggle("active", t === b));
+      toolState.cat = b.dataset.cat; renderTools();
+    });
+    const search = $("#toolSearch");
+    if (search) search.addEventListener("input", () => { toolState.q = search.value; renderTools(); });
+  }
 
-function parseEntry(line) {
-  const m = line.match(/^(新增|优化|修复)\s*(.+)$/);
-  if (!m) return { cls: "", text: line };
-  const cls = { 新增: "add", 优化: "opt", 修复: "fix" }[m[1]];
-  return { cls, key: m[1], text: m[2] };
-}
-
-const LITE_LINKS = {
-  github: "https://github.com/Shallow-Y/HyperIntervalsLite-Release/releases",
-  gitee: "https://gitee.com/shallow-y/hyper-intervals-lite-release/releases",
-};
-
-function renderRelease(channel) {
-  const r = releases[channel];
-  if (!r) {
-    // Lite 暂无本地日志数据时，引导去发布页
-    $("#rcTitle").textContent = channel === "lite" ? "HyperIntervals Lite" : "加载失败";
-    $("#rcMeta").textContent = channel === "lite" ? "Lite 版更新日志暂未收录，可前往发布页查看。" : "";
-    const badge = $("#rcBadge");
-    badge.textContent = channel === "lite" ? "Lite" : "—";
+  /* ---------- changelog ---------- */
+  const releases = {};
+  function parseEntry(line) {
+    const m = line.match(/^(新增|优化|修复)\s*(.+)$/);
+    if (!m) return { cls: "", text: line };
+    return { cls: ({ 新增: "add", 优化: "opt", 修复: "fix" })[m[1]], key: m[1], text: m[2] };
+  }
+  const LITE_LINKS = {
+    github: "https://github.com/Shallow-Y/HyperIntervalsLite-Release/releases",
+    gitee: "https://gitee.com/shallow-y/hyper-intervals-lite-release/releases",
+  };
+  function renderRelease(channel) {
+    const r = releases[channel];
+    const title = $("#rcTitle"), meta = $("#rcMeta"), badge = $("#rcBadge"), list = $("#rcList"), actions = $("#rcActions");
+    if (!r) {
+      const isLite = channel === "lite";
+      title.textContent = isLite ? "米柚工具箱 Lite" : "加载失败";
+      meta.textContent = isLite ? "Lite 版更新日志暂未收录，可前往发布页查看。" : "";
+      badge.textContent = isLite ? "Lite" : "—"; badge.classList.toggle("beta", channel !== "stable");
+      list.innerHTML = "";
+      actions.innerHTML = isLite
+        ? '<a class="btn btn-primary" href="' + LITE_LINKS.github + '" target="_blank" rel="noopener">GitHub 发布页</a><a class="btn btn-ghost" href="' + LITE_LINKS.gitee + '" target="_blank" rel="noopener">Gitee 发布页</a>'
+        : "";
+      return;
+    }
+    title.textContent = r.title || ("米柚工具箱 " + (r.versionName || ""));
+    meta.textContent = "版本 " + (r.versionName || "—") + (r.versionCode ? "（" + r.versionCode + "）" : "") + (r.publishedAt ? " · 发布于 " + r.publishedAt : "");
+    badge.textContent = ({ beta: "Beta", lite: "Lite" })[channel] || "正式版";
     badge.classList.toggle("beta", channel !== "stable");
-    $("#rcList").innerHTML = "";
-    $("#rcActions").innerHTML = channel === "lite"
-      ? `<a class="btn btn-primary" href="${LITE_LINKS.github}" target="_blank" rel="noopener">GitHub 发布页</a>
-         <a class="btn btn-ghost" href="${LITE_LINKS.gitee}" target="_blank" rel="noopener">Gitee 发布页</a>`
-      : "";
-    return;
-  }
-  $("#rcTitle").textContent = r.title || `HyperIntervals ${r.versionName}`;
-  $("#rcMeta").textContent = `版本 ${r.versionName}（${r.versionCode}） · 发布时间 ${r.publishedAt || "—"}`;
-  const badge = $("#rcBadge");
-  badge.textContent = { beta: "Beta", lite: "Lite" }[channel] || "正式版";
-  badge.classList.toggle("beta", channel !== "stable");
-
-  const items = (r.changelog || []).filter((l) => l.trim());
-  $("#rcList").innerHTML = items
-    .map((line, i) => {
+    const items = (r.changelog || []).filter((l) => String(l).trim());
+    list.innerHTML = items.map((line, i) => {
       const p = parseEntry(line);
-      if (!p.cls) return `<li class="${i === 0 ? "intro" : ""}">${esc(line)}</li>`;
-      return `<li><span class="rk ${p.cls}">${p.key}</span><span>${esc(p.text)}</span></li>`;
-    })
-    .join("");
-
-  const gh = r.downloads?.github || {};
-  const gt = r.downloads?.gitee || {};
-  $("#rcActions").innerHTML = [
-    gh.apkUrl ? `<a class="btn btn-primary" href="${esc(gh.apkUrl)}" target="_blank" rel="noopener">下载 APK（GitHub）</a>` : "",
-    gt.apkUrl ? `<a class="btn btn-ghost" href="${esc(gt.apkUrl)}" target="_blank" rel="noopener">下载 APK（Gitee）</a>` : "",
-    gh.releaseUrl ? `<a class="btn btn-ghost" href="${esc(gh.releaseUrl)}" target="_blank" rel="noopener">查看发布页</a>` : "",
-  ].join("");
-}
-
-$("#chTabs").addEventListener("click", (e) => {
-  const btn = e.target.closest(".qtab");
-  if (!btn) return;
-  document.querySelectorAll("#chTabs .qtab").forEach((t) => t.classList.toggle("active", t === btn));
-  renderRelease(btn.dataset.ch);
-});
-
-/* ---------- boot ---------- */
-(async () => {
-  try {
-    state.data = await loadJson("data/devices.json");
-    renderStats(state.data);
-    renderBrands();
-    renderCards();
-  } catch (err) {
-    $("#qCount").textContent = "设备数据加载失败：" + err.message;
-    $("#empty").hidden = false;
+      if (!p.cls) return '<li class="' + (i === 0 ? "intro" : "") + '">' + esc(line) + "</li>";
+      return '<li><span class="rk ' + p.cls + '">' + p.key + "</span><span>" + esc(p.text) + "</span></li>";
+    }).join("");
+    const gh = (r.downloads && r.downloads.github) || {}, gt = (r.downloads && r.downloads.gitee) || {};
+    actions.innerHTML = [
+      gh.apkUrl ? '<a class="btn btn-primary" href="' + esc(gh.apkUrl) + '" target="_blank" rel="noopener">下载 APK（GitHub）</a>' : "",
+      gt.apkUrl ? '<a class="btn btn-ghost" href="' + esc(gt.apkUrl) + '" target="_blank" rel="noopener">下载 APK（Gitee）</a>' : "",
+      gh.releaseUrl ? '<a class="btn btn-ghost" href="' + esc(gh.releaseUrl) + '" target="_blank" rel="noopener">查看发布页</a>' : "",
+    ].join("");
   }
-  try {
-    const [stable, beta, lite] = await Promise.all([
-      loadJson("data/stable.json"),
-      loadJson("data/beta.json"),
-      // Lite 日志为可选项：data/lite.json 存在则展示，不存在走发布页兜底
-      loadJson("data/lite.json").catch(() => null),
-    ]);
-    releases.stable = stable;
-    releases.beta = beta;
-    releases.lite = lite;
-    renderRelease("stable");
-  } catch (err) {
-    $("#rcTitle").textContent = "更新日志加载失败";
-    $("#rcMeta").textContent = err.message;
+  function bindChangelog() {
+    const tabs = $("#chTabs");
+    if (tabs) tabs.addEventListener("click", (e) => {
+      const b = e.target.closest(".tab"); if (!b) return;
+      $$(".tab", tabs).forEach((t) => t.classList.toggle("active", t === b));
+      renderRelease(b.dataset.ch);
+    });
   }
+  async function initReleases() {
+    try {
+      const [stable, beta, lite] = await Promise.all([
+        fetch("data/stable.json", { cache: "no-store" }).then((r) => r.json()),
+        fetch("data/beta.json", { cache: "no-store" }).then((r) => r.json()).catch(() => null),
+        fetch("data/lite.json", { cache: "no-store" }).then((r) => r.json()).catch(() => null),
+      ]);
+      releases.stable = stable; releases.beta = beta; releases.lite = lite;
+      renderRelease("stable");
+    } catch (e) {
+      const t = $("#rcTitle"); if (t) t.textContent = "更新日志加载失败";
+      const m = $("#rcMeta"); if (m) m.textContent = e.message;
+    }
+  }
+
+  /* ---------- boot ---------- */
+  document.addEventListener("DOMContentLoaded", () => {
+    fillCounts(); renderTicker(); renderTools(); bindTools(); bindChangelog(); initReleases();
+  });
 })();

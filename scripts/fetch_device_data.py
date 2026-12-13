@@ -14,7 +14,7 @@ HEADERS = {
     "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
     "Content-Type": "application/json",
     "Origin": "https://trust.mi.com",
-    "User-Agent": "HyperIntervals-Website-Data/1.0",
+    "User-Agent": "MIUIToolkit-Website-Data/1.0",
 }
 
 
