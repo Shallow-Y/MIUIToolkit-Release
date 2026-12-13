@@ -1,127 +1,103 @@
-# HyperIntervals-Release
+<div align="center">
 
-面向小米 / Redmi / POCO 设备的**信息查询与维护工具箱**，同时附带一套日常实用小工具。
-Android 原生应用，Kotlin + Jetpack Compose 编写，UI 基于 [Miuix](https://github.com/compose-miuix-ui/miuix)（澎湃 OS 风格组件库）。
+# 米柚工具箱 · MIUI Toolkit
 
-- **产物形态**：Arm64 APK（`applicationId: com.shallowy.intervals`）
-- **运行要求**：Android 8.0（API 26）及以上
-- **当前版本**：`26.9.Beta3`（`versionCode 2026092603`）
+**澎湃 OS / MIUI 风格的多功能设备工具箱**
 
----
+面向小米 / Redmi / POCO 设备，把硬件检测、日志分析、APK 安装、无水印下载、音效盒与系统维护收进一个 App。
 
-## 功能概览
+![platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
+![minSdk](https://img.shields.io/badge/minSdk-26-2f7cf6)
+![kotlin](https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white)
+![compose](https://img.shields.io/badge/Compose%20Multiplatform-1.12-4285F4)
 
-### 首页 · 当前设备
-
-- 设备卡片：机型、系统版本（优先读取 HyperOS 版本号）、发布时间、**更新终止日期（EOL）**
-- 维护状态标签：数据加载中显示「检测中」，不再出现先「维护中」后跳成「已终止」的闪跳
-- 公告记录入口：查看历史应用内公告
-
-### 数据 · 设备资料库
-
-- 检索与筛选小米系机型的维护状态、更新终止日期
-- 「显示海外型号」开关：开启后按数据源原始型号展示（如 `Xiaomi 14T Pro`）
-- 数据来源为公开的设备 EOL / AER 认证数据
-
-### 小工具 · 硬件与日志
-
-- **硬件信息**：一次日志分析汇总机型与系统版本、屏幕与触控 IC、内存与存储、UFS 健康状态、电池健康度
-- **电池健康度**：容量概览、循环次数、历史记录
-- **抓取日志**：解析 bugreport，输出功耗、内存、LPDDR、关机原因等专项分析页
-- **系统属性快照 / 已安装应用快照**：保存与对比系统状态
-- **系统更新包查询**、**禁用系统更新**、**快捷功能**、**应用管理**（导出 / 分享安装包，支持 `.apks`）
-
-### 实用工具
-
-- **APK 安装器**：系统安装器 / **Shizuku** 静默安装
-- **倒数日 · 生日**：支持农历
-- **抖音无水印下载**：粘贴分享链接或整段分享文本，解析下载视频、图文、音乐与封面
-- **悬浮时间**：悬浮窗显秒、实时更新通知、后台隐藏
-
-### 娱乐工具
-
-今日人品、手上跳蛋、音效盒
-
-### 设置
-
-- 应用风格拆分：顶栏与底栏可独立设置；底栏提供 经典 / 悬浮（含液态玻璃）样式，平板端悬浮底栏统一使用液态玻璃
-- 动态取色（含色系与调色风格选择）
-- 应用内更新：**稳定版 / 测试版**双通道、更新日志、帮助与反馈、赞赏支持
+</div>
 
 ---
 
-## 界面与交互
+## 最新版本
 
-| 能力 | 说明 |
-|---|---|
-| Miuix / HyperOS 风格 | 全局使用 Miuix 组件与该设计语言 |
-| 液态玻璃 | 基于 `io.github.kyant0:backdrop` 的实时模糊底栏与顶栏，含按压态与拖动选择器 |
-| 深色模式 | 全页面适配，图标与文字随主题反转 |
-| 大屏平行视界 | 基于 Activity Embedding，宽度 ≥600dp 时主页面收缩至左侧（0.34 : 0.66），支持一级页条目持久按压态与右边缘分隔线 |
-| 渐变模糊遮罩 | 顶栏滚动时渐进模糊，随侧边栏展开 / 进出平行视界自适应 |
-| 公平运行内存 | 适配小米 HyperOS 公平运行内存机制（`itgsa.intent.action.TRIM`） |
+| 项目 | 内容 |
+| --- | --- |
+| 版本 | **2.1.2** |
+| versionCode | 2026121203 |
+| 发布日期 | 2026-12-12 |
+| 产物 | app-release.apk（arm64-v8a） |
+| 系统要求 | Android 8.0（API 26）及以上 |
 
----
+### 2.1.2 更新内容
 
-## 技术栈
-
-| 层 | 选型 |
-|---|---|
-| 语言 / 构建 | Kotlin 2.4.0、AGP 9.2.1、Gradle Version Catalog、KSP |
-| UI | Jetpack Compose（BOM `2026.05.01`）、Material 3、**Miuix 0.9.4** |
-| 视觉特效 | `io.github.kyant0:backdrop` 2.0.1、`io.github.kyant0:shapes` 1.2.1、`material-color-utilities` |
-| 架构 | Hilt 依赖注入、ViewModel + StateFlow、`data/repository` 仓库层 |
-| 存储 | Room 2.8.4（设备 / EOL 数据）、DataStore Preferences（用户偏好） |
-| 网络 | Retrofit 2.11 + OkHttp 4.12 + Gson |
-| 系统能力 | `androidx.window`（Activity Embedding）、**Shizuku 13.1.5**、AndroidX Startup |
-| SDK | `compileSdk 37` / `targetSdk 37` / `minSdk 26`，Java 17，仅 `arm64-v8a` |
+- 米柚工具箱 2.0 正式版更新。本次更新对上个版本存在的问题进行了修复，同时还对软件进行了第一轮优化工作。如有问题，欢迎前往「设置 → 帮助与反馈」提交反馈~
+- 优化 下载与更新软件时的使用体验
 
 ---
 
-### 版本号约定
+## 下载
 
-- `versionCode`：`YYYYMMDD` + 当日构建序号，例如 `2026092603`
-- `versionName`：`26.9.<构建序号>`，Beta 通道形如 `26.9.Beta3`
-- Git tag：`v26.9.<发布日>.<当日构建序号>`，例如 `v26.9.26.3`
-- 三者需与 `ui/data/ChangelogData.kt` 首条更新日志的版本与日期保持一致
+> ⚠️ 请优先从下列官方渠道下载，避免来源不明的二次打包。
 
----
+| 渠道 | 说明 | 链接 |
+| --- | --- | --- |
+| **GitHub Releases** | 全球访问，更新第一时间推送 | https://github.com/Shallow-Y/MIUIToolkit-Release/releases |
+| **Gitee Releases** | 国内镜像，下载更稳定 | https://gitee.com/shallow-y/hyper-intervals-release/releases |
+| **AppShare** | 安卓应用分享站 | https://app.sharess.cn/s/7oOmmz |
+| **夸克网盘** | 网盘转存，便捷订阅 | https://pan.quark.cn/s/9b309c409d14 |
 
-## 发布渠道
-
-应用内更新读取发布仓库的通道元数据，**稳定版与测试版独立**：
-
-| 通道 | 元数据 | 下载源 |
-|---|---|---|
-| 稳定版 | `stable.json` | [GitHub Releases](https://github.com/Shallow-Y/HyperIntervals-Release/releases) · [Gitee Releases](https://gitee.com/shallow-y/hyper-intervals-release/releases) |
-| 测试版 | `beta.json` | 同上（Beta tag） |
+打开任一 Release 页面，下载最新的 app-release.apk 安装即可。
 
 ---
 
-## 官网
+## 主要功能
 
-`website/` 为官网工程（Kotlin Multiplatform / **Wasm** + Compose for Web）：
+共 **26 个内置工具**，按四类能力组织：
 
-- 构建：`./gradlew -p website wasmJsBrowserDistribution`
-- 部署：`.github/workflows/deploy-pages.yml` 每日定时 + 推送触发，产物发布到 `HyperIntervals-Release` 的 `gh-pages` 分支
-- 设备数据由 `website/scripts/fetch_device_data.py` 抓取并生成 `devices.json`
+- **硬件与检测**：硬件信息、电池健康、充电数据、电池信息、屏幕供应商、内存与存储、LPDDR 检测、关机原因、设备信息
+- **系统与维护**：系统属性快照、系统更新包查询、OTA 镜像提取、禁用系统更新、备份管理、小米安全中心、快捷功能
+- **下载与安装**：APK 安装器（系统 / Shizuku 静默安装，支持 .apks）、已安装应用管理、抖音无水印下载、快手无水印下载、Shizuku 专区
+- **娱乐与实用**：音效盒、今日人品、手上跳蛋、悬浮时间、气密性测试
 
----
+### 特性
 
-## 第三方组件
-
-感谢以下开源项目：
-
-- [Miuix](https://github.com/compose-miuix-ui/miuix)（Apache-2.0）—— 澎湃 OS 风格 Compose Multiplatform 组件库
-- `io.github.kyant0:shapes`、`io.github.kyant0:backdrop` —— 形状库与实时模糊（液态玻璃效果）
-- [material-color-utilities](https://github.com/material-foundation/material-color-utilities) —— 动态取色
-- [Shizuku](https://github.com/RikkaApps/Shizuku) —— 免 Root 的系统级调用
-- AndroidX、Kotlin、Room、Hilt、Retrofit / OkHttp 等基础设施
+- **澎湃 OS 风格 UI**：基于项目内 fork 的 Miuix 组件库，液态玻璃 / 柔光材质与动态取色
+- **深浅色与多语言**：跟随系统或手动切换，界面提供简体中文与 English
+- **平板适配**：大屏平行视界与侧边导航
+- **双通道更新**：稳定版 / Beta 独立通道，应用内检查更新与更新日志
 
 ---
 
-## 说明
+## 安装说明
 
-- 本项目与小米、Redmi、POCO 及其关联公司**无隶属或合作关系**；设备型号、维护状态与更新终止日期等信息均来自公开数据源，仅供参考。
-- 仓库中的代码为私有代码，**未附开源许可证**；对外提供的仅为构建产物（APK）。
-- 使用 Shizuku 或系统更新相关功能需要相应授权，部分能力依赖设备与系统版本。
+1. 从上方任一渠道下载 app-release.apk；
+2. 在系统设置中允许「安装未知来源应用」；
+3. 打开 APK 完成安装；
+4. （可选）如需系统级功能（如静默安装 / 部分查询），安装并授权 [Shizuku](https://github.com/RikkaApps/Shizuku)。
+
+---
+
+## 相关链接
+
+- 源码仓库：https://github.com/Shallow-Y/MIUI-Toolkit
+- 问题反馈：https://github.com/Shallow-Y/MIUI-Toolkit/issues
+- 交流群 / 反馈问卷：见应用内「设置 → 帮助与反馈」
+
+---
+
+## 致谢
+
+本项目基于众多优秀开源项目构建，感谢：
+
+- [Miuix](https://github.com/compose-miuix-ui/miuix)（Apache-2.0）— 澎湃 OS 风格 Compose Multiplatform 组件库
+- [NexioUI](https://github.com/HaoZai000/NexioUI)（Apache-2.0）— 下拉菜单 / 底部弹窗等组件的参考与移植来源
+- [SoftGlass](https://github.com/HaoZai000/SoftGlass)、[kyant0 backdrop / shapes / capsule](https://github.com/Kyant0) — 液态玻璃与形状
+- [material-color-utilities](https://github.com/material-foundation/material-color-utilities) — 动态取色
+- [Shizuku](https://github.com/RikkaApps/Shizuku) — 免 Root 系统级调用
+
+---
+
+## 免责声明
+
+- 本项目为个人开发的开源项目，与小米、Redmi、POCO 及其关联公司**无任何隶属或合作关系**。
+- 设备型号、维护状态、EOL 等信息来自公开数据源，仅供参考。
+- 使用 Shizuku 或涉及系统级操作的功能时，请自行确认风险与授权范围。
+
+<div align="center"><sub>米柚工具箱 · MIUI Toolkit — 让设备维护与日常工具更顺手</sub></div>
