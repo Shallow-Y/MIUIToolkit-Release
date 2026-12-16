@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:41:59+00:00",
+  "generatedAt": "2026-12-16T13:28:57+00:00",
   "aer": [
     {
       "name": "REDMI 17C 5G",
@@ -3245,6 +3245,61 @@
     }
   ],
   "iotSupport": [
+    {
+      "name": "Xiaomi Robot Vacuum 6 Max",
+      "brand": "Xiaomi",
+      "releaseDate": "2026-05-01",
+      "updateEndDate": "2027-12-06",
+      "updateFrequency": "",
+      "initialOs": "",
+      "futureOs": "",
+      "active": true,
+      "deviceType": "扫地机"
+    },
+    {
+      "name": "小米电子温湿度计Pro",
+      "brand": "Xiaomi",
+      "releaseDate": "2026-11-01",
+      "updateEndDate": "2028-12-06",
+      "updateFrequency": "",
+      "initialOs": "",
+      "futureOs": "",
+      "active": true,
+      "deviceType": "其他"
+    },
+    {
+      "name": "米家八电极体脂秤 S800",
+      "brand": "Xiaomi",
+      "releaseDate": "2026-12-01",
+      "updateEndDate": "2028-07-31",
+      "updateFrequency": "",
+      "initialOs": "",
+      "futureOs": "",
+      "active": true,
+      "deviceType": "健康与健身"
+    },
+    {
+      "name": "米家桌面照片打印机 2",
+      "brand": "Xiaomi",
+      "releaseDate": "2026-12-01",
+      "updateEndDate": "2028-08-31",
+      "updateFrequency": "",
+      "initialOs": "",
+      "futureOs": "",
+      "active": true,
+      "deviceType": "打印机"
+    },
+    {
+      "name": "Xiaomi Robot Vacuum 6",
+      "brand": "Xiaomi",
+      "releaseDate": "2026-07-01",
+      "updateEndDate": "2027-12-06",
+      "updateFrequency": "",
+      "initialOs": "",
+      "futureOs": "",
+      "active": true,
+      "deviceType": "扫地机"
+    },
     {
       "name": "小米智能空气净化器 Elite",
       "brand": "Xiaomi",
