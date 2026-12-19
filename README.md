@@ -76,8 +76,7 @@
 
 ## 相关链接
 
-- 源码仓库：https://github.com/Shallow-Y/MIUI-Toolkit
-- 问题反馈：https://github.com/Shallow-Y/MIUI-Toolkit/issues
+- 问题反馈：https://github.com/Shallow-Y/MIUIToolkit-Release/issues
 - 交流群 / 反馈问卷：见应用内「设置 → 帮助与反馈」
 
 ---
