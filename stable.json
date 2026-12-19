@@ -1,31 +1,34 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "versionName": "2.1.2",
-  "versionCode": 2026121203,
-  "tagName": "v2.1.2",
-  "title": "米柚工具箱 2.1.2 正式版",
+  "versionName": "2.1.3",
+  "versionCode": 2026121904,
+  "tagName": "v2.1.3",
+  "title": "米柚工具箱 2.1.3 正式版",
   "changelog": [
-    "米柚工具箱 2.0 正式版更新。本次更新对上个版本存在的问题进行了修复，同时还对软件进行了第一轮优化工作。如果您在使用中遇到任何问题，欢迎前往「设置→帮助与反馈」提交反馈~",
-    "优化 下线实用工具「倒数日」",
-    "优化 下拉菜单与底部弹窗的显示与动画效果（感谢@HaoZai000的开源项目NexioUI）",
-    "优化 「预测性返回动画」开关现在对下拉菜单与底部弹窗同样生效",
-	"优化 下载与更新软件时的使用体验",
-    "修复 关闭「高级材质」或在安卓低版本的设备上，下拉菜单背景显示为直角矩形的问题",
-    "修复 部分场景下下拉菜单面板的模糊丢失、渲染错位的问题",
-    "修复 平板端「小米安全中心」一直停留在「正在读取设备信息 / 检测中」、无法给出维护状态的问题",
-    "修复 平板端小部件自定义页底部弹窗存在遮挡预览框的问题",
-    "修复 部分场景下显示背景模糊时文本内容缺失的问题"
+    "米柚工具箱 2.1.3 正式版更新。本次更新新增「动态」一级页与「拨号指令」「壁纸提取」等工具，并对首页快捷工具的动画与多处界面细节进行了优化。如您在使用中遇到任何问题，欢迎前往「设置→帮助与反馈」提交反馈~",
+    "▍全新动态",
+    "新增 「动态」一级页，包含「官方资讯」「OS公告」「OS推送计划」三个标签",
+    "新增 小米社区帖子详情页，可查看帖子正文、配图与评论，支持热门 / 最新排序与链接跳转",
+    "新增 「OS推送计划」时间表，按分类展示发版计划，点开可查看各批次机型",
+    "▍实用工具",
+    "新增 「拨号指令」工具，列出常用系统拨号指令，点一下即自动填入系统拨号盘",
+    "新增 「壁纸提取」工具，可读取小米系统保存的历史壁纸并保存到相册",
+    "▍体验与优化",
+    "新增 首页快捷工具「一镜到底」转场：点击时从原图标位置放大到页面，返回时缩回图标",
+    "优化 底部弹窗的背景模糊效果",
+    "优化 应用存储占用，下线广告相关服务",
+    "修复 部分场景下异常闪退的问题"
   ],
-  "publishedAt": "2026-12-12",
+  "publishedAt": "2026-12-19",
   "downloads": {
     "github": {
-      "releaseUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/tag/v2.1.2",
-      "apkUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/download/v2.1.2/app-release.apk"
+      "releaseUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/tag/v2.1.3",
+      "apkUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/download/v2.1.3/app-release.apk"
     },
     "gitee": {
-      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/tag/v2.1.2",
-      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/download/v2.1.2/app-release.apk"
+      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/tag/v2.1.3",
+      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/download/v2.1.3/app-release.apk"
     }
   }
 }
