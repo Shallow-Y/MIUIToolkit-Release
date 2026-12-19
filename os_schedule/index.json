@@ -1,0 +1,19 @@
+{
+  "files": [
+    "hyperos_4_1_beta.json",
+    "hyperos_4_0_stable.json",
+    "hyperos_4_0_beta.json",
+    "hyperos_3_1_stable.json",
+    "hyperos_3_1_beta.json",
+    "hyperos_3_0_stable.json",
+    "hyperos_3_0_beta.json",
+    "hyperos_2_2_stable.json",
+    "hyperos_2_0_stable.json",
+    "hyperos_2_0_beta.json",
+    "hyperos_1_0_stable.json",
+    "hyperos_1_0_dev.json",
+    "miui_14_stable.json",
+    "miui_14_dev.json",
+    "miui_13_stable.json"
+  ]
+}
