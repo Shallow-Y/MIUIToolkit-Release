@@ -1,0 +1,148 @@
+{
+  "id": "hyperos_2_0_stable",
+  "title": "小米澎湃OS 2 正式版",
+  "version": "2.0",
+  "channel": "正式版",
+  "groups": [
+    {
+      "id": "batch_1",
+      "name": "第一批存量机型",
+      "month": "2024年11月",
+      "note": "预计2024年11月起陆续推送",
+      "categories": [
+        {
+          "name": "Xiaomi手机",
+          "items": [
+            "Xiaomi 14 Ultra（支持Xiaomi HyperAI）",
+            "Xiaomi 14 Pro 钛金属版（卫星通讯）（支持Xiaomi HyperAI）",
+            "Xiaomi 14 Pro（支持Xiaomi HyperAI）",
+            "Xiaomi 14（支持Xiaomi HyperAI）",
+            "Xiaomi MIX Fold 4（支持Xiaomi HyperAI）",
+            "Xiaomi MIX Flip（支持Xiaomi HyperAI）"
+          ]
+        },
+        {
+          "name": "Redmi手机",
+          "items": [
+            "Redmi K70 至尊版（支持Xiaomi HyperAI）",
+            "Redmi K70 Pro（支持Xiaomi HyperAI）",
+            "Redmi K70（支持Xiaomi HyperAI）",
+            "Redmi K70E（支持Xiaomi HyperAI）"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 6S Pro 12.4（支持Xiaomi HyperAI）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_2",
+      "name": "第二批存量机型",
+      "month": "2024年12月",
+      "note": "预计2024年12月起陆续推送",
+      "categories": [
+        {
+          "name": "Xiaomi手机",
+          "items": [
+            "Xiaomi 13 Ultra（支持Xiaomi HyperAI）",
+            "Xiaomi 13 Pro（支持Xiaomi HyperAI）",
+            "Xiaomi 13（支持Xiaomi HyperAI）",
+            "Xiaomi MIX Fold 3（支持Xiaomi HyperAI）",
+            "Xiaomi Civi 4 Pro（支持Xiaomi HyperAI）"
+          ]
+        },
+        {
+          "name": "Redmi手机",
+          "items": [
+            "Redmi K60 至尊版（支持Xiaomi HyperAI）",
+            "Redmi K60 Pro（支持Xiaomi HyperAI）",
+            "Redmi K60",
+            "Redmi K60E",
+            "Redmi Turbo 3（支持Xiaomi HyperAI）",
+            "Redmi Note 14 Pro+",
+            "Redmi Note 14 Pro",
+            "Redmi Note 14 5G"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 6 Max 14",
+            "Xiaomi Pad 6 Pro",
+            "Redmi Pad Pro 5G",
+            "Redmi Pad Pro",
+            "Redmi Pad SE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_3",
+      "name": "第三批存量机型",
+      "month": "2025年上半年",
+      "note": "预计2025年上半年开始陆续推送",
+      "categories": [
+        {
+          "name": "Xiaomi手机",
+          "items": [
+            "Xiaomi 12S Ultra",
+            "Xiaomi 12S Pro",
+            "Xiaomi 12S",
+            "Xiaomi 12 Pro 天玑版",
+            "Xiaomi 12 Pro",
+            "Xiaomi 12",
+            "Xiaomi 11 Ultra",
+            "Xiaomi 11 Pro",
+            "Xiaomi 11",
+            "Xiaomi 11 青春活力版",
+            "Xiaomi MIX Fold 2",
+            "Xiaomi Civi 3",
+            "Xiaomi Civi 2"
+          ]
+        },
+        {
+          "name": "Redmi手机",
+          "items": [
+            "Redmi K50 至尊版",
+            "Redmi K50 电竞版",
+            "Redmi K50 Pro",
+            "Redmi K50",
+            "Redmi Note 13 Pro+",
+            "Redmi Note 13 Pro",
+            "Redmi Note 13R Pro",
+            "Redmi Note 13R",
+            "Redmi Note 13 5G",
+            "Redmi Note 12 Pro 极速版",
+            "Redmi Note 12 Turbo",
+            "Redmi Note 12 Pro+",
+            "Redmi Note 12 Pro",
+            "Redmi Note 12 潮流版",
+            "Redmi Note 12 探索版",
+            "Redmi Note 12 5G",
+            "Redmi Note 12R Pro",
+            "Redmi Note 12T Pro",
+            "Redmi Note 12R",
+            "Redmi Note 11T Pro+",
+            "Redmi Note 11T Pro",
+            "Redmi 14R 5G",
+            "Redmi 14C",
+            "Redmi 13R 5G",
+            "Redmi 13C 5G",
+            "Redmi 12R",
+            "Redmi 12 5G"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 6",
+            "Xiaomi Pad 5 Pro 12.4"
+          ]
+        }
+      ]
+    }
+  ]
+}

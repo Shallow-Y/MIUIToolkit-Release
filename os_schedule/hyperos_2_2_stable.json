@@ -1,0 +1,122 @@
+{
+  "id": "hyperos_2_2_stable",
+  "title": "小米澎湃OS 2.2 正式版",
+  "version": "2.2",
+  "channel": "正式版",
+  "groups": [
+    {
+      "id": "batch_1",
+      "name": "第一批机型",
+      "month": "2025年5月",
+      "note": "5月28日开始陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 15 Ultra",
+            "Xiaomi 15 Pro",
+            "Xiaomi 15",
+            "Xiaomi 14 Ultra",
+            "Xiaomi 14 Pro",
+            "Xiaomi 14 Pro 钛金属版（卫星通讯）",
+            "Xiaomi 14",
+            "Xiaomi MIX Fold 4",
+            "Xiaomi MIX Flip",
+            "REDMI K80 Pro",
+            "REDMI K80",
+            "REDMI K70 至尊版",
+            "REDMI K70 Pro",
+            "REDMI K70",
+            "REDMI K70E"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 7 Pro",
+            "Xiaomi Pad 7",
+            "Xiaomi Pad 6S Pro 12.4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_2",
+      "name": "第二批机型",
+      "month": "2025年6月",
+      "note": "不晚于6月20日开始陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 13 Ultra",
+            "Xiaomi 13 Pro",
+            "Xiaomi 13",
+            "Xiaomi MIX Fold 3",
+            "Xiaomi Civi 4 Pro",
+            "REDMI K60 至尊版",
+            "REDMI K60 Pro",
+            "REDMI K60",
+            "REDMI Turbo 4 Pro",
+            "REDMI Turbo 4",
+            "REDMI Turbo 3",
+            "REDMI Note 14 Pro+",
+            "REDMI Note 14 Pro",
+            "REDMI Note 14 5G"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 6 Max 14",
+            "Xiaomi Pad 6 Pro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_3",
+      "name": "第三批机型",
+      "month": "2025年7月",
+      "note": "7月内开始陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 12S Ultra",
+            "Xiaomi 12S Pro",
+            "Xiaomi 12S",
+            "Xiaomi 12 Pro",
+            "Xiaomi 12",
+            "Xiaomi MIX Fold 2",
+            "Xiaomi Civi 3",
+            "Xiaomi Civi 2",
+            "REDMI K50 至尊版",
+            "REDMI Note 13 Pro",
+            "REDMI Note 13 Pro+",
+            "REDMI Note 13 5G",
+            "REDMI Note 13R Pro",
+            "REDMI Note 13R",
+            "REDMI Note 12 Turbo",
+            "REDMI Note 12T Pro",
+            "REDMI Note 12R",
+            "REDMI 14R 5G",
+            "REDMI 14C",
+            "REDMI 13R 5G",
+            "REDMI 13C 5G",
+            "REDMI 12 5G",
+            "REDMI 12R"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "REDMI Pad Pro",
+            "REDMI Pad Pro 5G",
+            "REDMI Pad SE"
+          ]
+        }
+      ]
+    }
+  ]
+}

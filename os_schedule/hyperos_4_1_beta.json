@@ -1,0 +1,36 @@
+{
+  "id": "hyperos_4_1_beta",
+  "title": "小米澎湃OS 4.1 Beta 版",
+  "version": "4.1",
+  "channel": "Beta 版",
+  "groups": [
+    {
+      "id": "recruit_1",
+      "name": "第一批机型",
+      "month": "2026年12月",
+      "note": "12月16日10点开启招募。每个机型分两个批次招募：第一批招募用户将在12月17日陆续收到推送，第二批用户预计在第一批次推送后的10天内收到更新",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 18 Fold",
+            "Xiaomi 18 Pro Max",
+            "Xiaomi 18 Pro",
+            "Xiaomi 18",
+            "REDMI K100 Pro Max",
+            "REDMI K100 Pro",
+            "REDMI K100"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 9 Pro Max",
+            "Xiaomi Pad 9 Pro",
+            "Xiaomi Pad 9"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "hyperos_2_0_beta",
+  "title": "小米澎湃OS 2 Beta 版",
+  "version": "2.0",
+  "channel": "Beta 版",
+  "groups": [
+    {
+      "id": "all",
+      "name": "全部机型",
+      "month": "2024年10月",
+      "note": "2024年10月18日起开始招募",
+      "categories": [
+        {
+          "name": "Xiaomi手机",
+          "items": [
+            "Xiaomi 15 Pro",
+            "Xiaomi 15",
+            "Xiaomi 14 Ultra",
+            "Xiaomi 14 Pro 钛金属版（卫星通讯）",
+            "Xiaomi 14 Pro",
+            "Xiaomi 14",
+            "Xiaomi MIX Fold 4",
+            "Xiaomi MIX Flip",
+            "Xiaomi 13 Ultra",
+            "Xiaomi 13 Pro",
+            "Xiaomi 13"
+          ]
+        },
+        {
+          "name": "Redmi手机",
+          "items": [
+            "Redmi K70 至尊版",
+            "Redmi K70 Pro",
+            "Redmi K70",
+            "Redmi K70E",
+            "Redmi K60 至尊版"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 6S Pro 12.4"
+          ]
+        }
+      ]
+    }
+  ]
+}

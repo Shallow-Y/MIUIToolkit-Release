@@ -1,0 +1,59 @@
+{
+  "id": "miui_14_dev",
+  "title": "MIUI 14 开发版",
+  "version": "14",
+  "channel": "开发版",
+  "groups": [
+    {
+      "id": "batch_1",
+      "name": "第一批机型",
+      "month": "2022年12月",
+      "note": "预计2022年12月11日24点前发布。注：因折叠屏机型底层架构与普通机型存在较大差异，为了给米粉朋友们相对更好的使用体验，MIX FOLD正在适配MIUI14+Android13，适配结束后会进行发布，感谢米粉朋友们的支持和理解",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 12S Ultra",
+            "Xiaomi 12S Pro",
+            "Xiaomi 12S",
+            "Xiaomi 12 Pro 天玑版",
+            "Xiaomi 12 Pro",
+            "Xiaomi 12",
+            "Xiaomi 12X",
+            "Xiaomi MIX 4",
+            "Xiaomi 11 Ultra",
+            "Xiaomi 11 Pro",
+            "Xiaomi 11",
+            "Xiaomi 11 青春版",
+            "Xiaomi 10S",
+            "Xiaomi Civi 1S",
+            "Xiaomi Civi",
+            "Redmi K50 至尊版",
+            "Redmi K50 电竞版",
+            "Redmi K50 Pro",
+            "Redmi K50",
+            "Redmi K40S",
+            "Redmi K40 游戏增强版",
+            "Redmi K40 Pro+",
+            "Redmi K40 Pro",
+            "Redmi K40",
+            "Redmi Note 11T Pro+",
+            "Redmi Note 11T Pro",
+            "Redmi Note 11 Pro+",
+            "Redmi Note 11 Pro",
+            "Redmi Note 10 Pro",
+            "Xiaomi MIX Fold 2"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "小米平板5 Pro",
+            "小米平板5 Pro 5G",
+            "小米平板5"
+          ]
+        }
+      ]
+    }
+  ]
+}

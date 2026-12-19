@@ -1,0 +1,92 @@
+{
+  "id": "hyperos_3_0_beta",
+  "title": "小米澎湃OS 3 Beta 版",
+  "version": "3.0",
+  "channel": "Beta 版",
+  "groups": [
+    {
+      "id": "batch_1",
+      "name": "第一批机型",
+      "month": "2025年8月",
+      "note": "8月29日开启陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 15 Ultra",
+            "Xiaomi 15S Pro",
+            "Xiaomi 15 Pro",
+            "Xiaomi 15",
+            "REDMI K80 Pro",
+            "REDMI K80 至尊版"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 7S Pro 12.5",
+            "Xiaomi Pad 7 Pro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_2",
+      "name": "第二批机型",
+      "month": "2025年9月",
+      "note": "9月15日开启陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi MIX Flip 2",
+            "REDMI K80"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 7 Ultra",
+            "Xiaomi Pad 7",
+            "REDMI K Pad"
+          ]
+        },
+        {
+          "name": "电视",
+          "items": [
+            "小米电视S Pro Mini LED 2025系列",
+            "小米电视S Pro Mini LED系列"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_3",
+      "name": "第三批机型",
+      "month": "2025年9月",
+      "note": "9月26日开启陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi MIX Fold 4",
+            "Xiaomi MIX Flip",
+            "Xiaomi 14 Ultra / Xiaomi 14 Ultra 钛金属特别版",
+            "Xiaomi 14 Pro / Xiaomi 14 Pro 钛金属特别版",
+            "Xiaomi 14",
+            "REDMI K70 Pro",
+            "REDMI K70 至尊版",
+            "REDMI K70",
+            "REDMI K70E"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 6S Pro 12.4"
+          ]
+        }
+      ]
+    }
+  ]
+}

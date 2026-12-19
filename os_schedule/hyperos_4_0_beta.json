@@ -1,0 +1,101 @@
+{
+  "id": "hyperos_4_0_beta",
+  "title": "小米澎湃OS 4 Beta 版",
+  "version": "4.0",
+  "channel": "Beta 版",
+  "groups": [
+    {
+      "id": "batch_1",
+      "name": "第一批机型",
+      "month": "2026年8月",
+      "note": "8月14日下午开启陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 17 Ultra / Xiaomi 17 Ultra 徕卡版",
+            "Xiaomi 17 Pro Max",
+            "Xiaomi 17 Pro",
+            "Xiaomi 17",
+            "REDMI K90 Pro Max / REDMI K90 Pro Max 冠军版",
+            "REDMI K90"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 8 Pro",
+            "Xiaomi Pad 8"
+          ]
+        },
+        {
+          "name": "电视",
+          "items": [
+            "小米电视S Pro Mini LED 2026系列"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_2",
+      "name": "第二批机型",
+      "month": "2026年8月",
+      "note": "8月27日起开启陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 17 Max",
+            "Xiaomi 17T Pro",
+            "Xiaomi 17T",
+            "Xiaomi 15 Ultra / Xiaomi 15 Ultra 双卫星版",
+            "Xiaomi 15S Pro",
+            "Xiaomi 15 Pro",
+            "Xiaomi 15",
+            "REDMI K90 Max",
+            "REDMI K90 至尊版"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "REDMI K Pad 2"
+          ]
+        },
+        {
+          "name": "电视",
+          "items": [
+            "REDMI 电视 A Pro 43 2026",
+            "REDMI 电视 A Pro 50 2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_3",
+      "name": "第三批机型",
+      "month": "2026年9月",
+      "note": "9月17日起开启陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "REDMI K100 Pro Max",
+            "REDMI K100 Pro",
+            "REDMI K80 Pro",
+            "REDMI K80 至尊版",
+            "REDMI K80",
+            "Xiaomi MIX Flip 2"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 7 Ultra",
+            "Xiaomi Pad 7S Pro 12.5"
+          ]
+        }
+      ]
+    }
+  ]
+}

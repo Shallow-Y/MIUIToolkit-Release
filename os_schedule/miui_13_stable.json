@@ -1,0 +1,88 @@
+{
+  "id": "miui_13_stable",
+  "title": "MIUI 13 稳定版",
+  "version": "13",
+  "channel": "稳定版",
+  "groups": [
+    {
+      "id": "batch_1",
+      "name": "第一批机型",
+      "month": "2022年1月",
+      "note": "预计2022年1月底左右陆续发布。注：Xiaomi 12 系列出厂内置 MIUI13",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 11 Ultra",
+            "Xiaomi 11 Pro",
+            "Xiaomi 11"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "小米平板5 Pro 5G",
+            "小米平板5 Pro",
+            "小米平板5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_2",
+      "name": "第二批机型",
+      "month": "2022年3月",
+      "note": "预计2022年3月底左右陆续发布",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Redmi K40 Pro",
+            "Redmi K40",
+            "Xiaomi MIX 4",
+            "Xiaomi 11 青春版",
+            "小米10S",
+            "Redmi Note 10 Pro",
+            "Redmi K40 游戏增强版",
+            "Redmi K30S 至尊纪念版",
+            "小米10至尊纪念版",
+            "小米10",
+            "小米10 Pro",
+            "Redmi K30 Pro",
+            "Redmi Note 10",
+            "Xiaomi Civi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_3",
+      "name": "第三批机型",
+      "month": "2022年5月",
+      "note": "预计2022年5月底左右陆续发布。注：Redmi 10X 4G、Redmi 9、Redmi Note 9 4G 目前仍有一些问题尚未解决，预计8月底左右陆续发布，感谢大家的理解",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "小米10 青春版",
+            "Redmi Note 9 Pro",
+            "Redmi Note 9 4G",
+            "Redmi K30",
+            "Redmi K30 5G",
+            "Redmi K30i 5G",
+            "Redmi 10X",
+            "Redmi 10X Pro",
+            "Redmi Note 9",
+            "Redmi K30 至尊纪念版",
+            "Redmi Note 11 Pro",
+            "Redmi Note 11 Pro+",
+            "Redmi 10X 4G",
+            "Redmi 9",
+            "小米9 Pro 5G",
+            "小米CC9 Pro"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "hyperos_3_1_beta",
+  "title": "小米澎湃OS 3.1 Beta 版",
+  "version": "3.1",
+  "channel": "Beta 版",
+  "groups": [
+    {
+      "id": "batch_1",
+      "name": "第一批机型",
+      "month": "2026年1月",
+      "note": "1月22日开启招募",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 17 Ultra",
+            "Xiaomi 17 Pro Max",
+            "Xiaomi 17 Pro",
+            "Xiaomi 17",
+            "REDMI K90 Pro Max",
+            "REDMI K90"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 8 Pro",
+            "Xiaomi Pad 8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_2",
+      "name": "第二批机型",
+      "month": "2026年1月",
+      "note": "1月29日开启招募",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 15 Ultra",
+            "Xiaomi 15S Pro",
+            "Xiaomi 15 Pro",
+            "Xiaomi 15",
+            "Xiaomi 14 Ultra",
+            "Xiaomi 14 Pro",
+            "Xiaomi 14 Pro 钛金属特别版",
+            "Xiaomi 14",
+            "Xiaomi MIX Flip 2",
+            "REDMI K80 Pro",
+            "REDMI K80 至尊版",
+            "REDMI K80"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 7 Ultra"
+          ]
+        }
+      ]
+    }
+  ]
+}

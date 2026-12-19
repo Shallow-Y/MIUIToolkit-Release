@@ -1,0 +1,154 @@
+{
+  "id": "hyperos_1_0_stable",
+  "title": "小米澎湃OS 1 正式版",
+  "version": "1.0",
+  "channel": "正式版",
+  "groups": [
+    {
+      "id": "batch_1",
+      "name": "第一批机型",
+      "month": "2023年12月",
+      "note": "已于2023年12月1日开始陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 13 Ultra",
+            "Redmi K60 至尊版"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_2",
+      "name": "第二批机型",
+      "month": "2023年12月",
+      "note": "将于2023年12月7日开始陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 13 Pro",
+            "Xiaomi 13",
+            "Redmi K60 Pro",
+            "Redmi K60"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 6 Max 14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_3",
+      "name": "第三批机型",
+      "month": "2024年1月",
+      "note": "预计将于2024年1月开始陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi MIX Fold 3",
+            "Xiaomi MIX Fold 2"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 6 Pro",
+            "Xiaomi Pad 6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_4",
+      "name": "第四批机型",
+      "month": "2024年1月至2024年6月",
+      "note": "预计2024年1月至2024年6月开始陆续推送",
+      "categories": [
+        {
+          "name": "Xiaomi手机",
+          "items": [
+            "MIX FOLD折叠屏手机",
+            "Xiaomi MIX 4",
+            "Xiaomi 12S Ultra",
+            "Xiaomi 12S Pro",
+            "Xiaomi 12S",
+            "Xiaomi 12 Pro 天玑版",
+            "Xiaomi 12 Pro",
+            "Xiaomi 12",
+            "Xiaomi 12X",
+            "Xiaomi 11 Ultra",
+            "Xiaomi 11 Pro",
+            "Xiaomi 11",
+            "Xiaomi 11 青春活力版",
+            "Xiaomi 10S",
+            "Xiaomi 10 至尊纪念版",
+            "Xiaomi 10 Pro",
+            "Xiaomi 10",
+            "Xiaomi Civi 3",
+            "Xiaomi Civi 2",
+            "Xiaomi Civi 1S",
+            "Xiaomi Civi"
+          ]
+        },
+        {
+          "name": "Redmi手机",
+          "items": [
+            "Redmi K60E",
+            "Redmi K50 至尊版",
+            "Redmi K50 电竞版",
+            "Redmi K50 Pro",
+            "Redmi K50",
+            "Redmi K40S",
+            "Redmi K40 游戏增强版",
+            "Redmi K40 Pro+",
+            "Redmi K40 Pro",
+            "Redmi K40",
+            "Redmi Note 13 Pro+",
+            "Redmi Note 13 Pro",
+            "Redmi Note 13 5G",
+            "Redmi Note 13R Pro",
+            "Redmi 13R 5G",
+            "Redmi Note 12 Turbo",
+            "Redmi Note 12T Pro",
+            "Redmi Note 12 Pro 极速版",
+            "Redmi Note 12 Pro+",
+            "Redmi Note 12 Pro",
+            "Redmi Note 12 探索版",
+            "Redmi Note 12 潮流版",
+            "Redmi Note 12 5G",
+            "Redmi Note 12R Pro",
+            "Redmi Note 12R",
+            "Redmi 12R",
+            "Redmi 12 5G",
+            "Redmi Note 11T Pro+",
+            "Redmi Note 11T Pro",
+            "Redmi Note 11 Pro+",
+            "Redmi Note 11 Pro",
+            "Redmi Note 11 5G",
+            "Redmi Note 11R",
+            "Redmi Note 11E Pro",
+            "Redmi Note 11E",
+            "Redmi 12C"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 5 Pro 12.4",
+            "Xiaomi Pad 5 Pro 5G",
+            "Xiaomi Pad 5 Pro",
+            "Xiaomi Pad 5",
+            "Redmi Pad SE",
+            "Redmi Pad"
+          ]
+        }
+      ]
+    }
+  ]
+}

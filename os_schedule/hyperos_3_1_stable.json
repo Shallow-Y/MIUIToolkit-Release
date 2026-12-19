@@ -1,0 +1,144 @@
+{
+  "id": "hyperos_3_1_stable",
+  "title": "小米澎湃OS 3.1 正式版",
+  "version": "3.1",
+  "channel": "正式版",
+  "groups": [
+    {
+      "id": "batch_1",
+      "name": "第一批机型",
+      "month": "2026年3月",
+      "note": "3月11日起开始陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 17 Ultra 徕卡版",
+            "Xiaomi 17 Ultra",
+            "Xiaomi 17 Pro Max",
+            "Xiaomi 17 Pro",
+            "Xiaomi 17",
+            "REDMI K90 Pro Max",
+            "REDMI K90"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 8 Pro",
+            "Xiaomi Pad 8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_2",
+      "name": "第二批机型",
+      "month": "2026年3月",
+      "note": "不晚于3月31日开始陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 15 Ultra",
+            "Xiaomi 15S Pro",
+            "Xiaomi 15 Pro",
+            "Xiaomi 15",
+            "Xiaomi MIX Flip 2",
+            "REDMI K80 Pro",
+            "REDMI K80 至尊版",
+            "REDMI K80",
+            "REDMI Turbo 5 Max",
+            "REDMI Turbo 5"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 7 Ultra",
+            "Xiaomi Pad 7S Pro 12.5",
+            "Xiaomi Pad 7 Pro",
+            "Xiaomi Pad 7",
+            "REDMI K Pad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_3",
+      "name": "第三批机型",
+      "month": "2026年4月",
+      "note": "不晚于4月15日开始陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 14 Ultra",
+            "Xiaomi 14 Ultra 钛金属特别版",
+            "Xiaomi 14 Pro",
+            "Xiaomi 14 Pro 钛金属特别版",
+            "Xiaomi 14",
+            "Xiaomi MIX Fold 4",
+            "Xiaomi MIX Flip",
+            "Xiaomi Civi 5 Pro",
+            "REDMI K70 Pro",
+            "REDMI K70 至尊版",
+            "REDMI K70",
+            "REDMI K70E",
+            "REDMI Turbo 4 Pro",
+            "REDMI Turbo 4",
+            "REDMI Note 15 Pro+",
+            "REDMI Note 15 Pro",
+            "REDMI Note 15"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "REDMI Pad 2 Pro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_4",
+      "name": "第四批机型",
+      "month": "2026年4月",
+      "note": "4月23日起开始陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 13 Ultra",
+            "Xiaomi 13 Pro",
+            "Xiaomi 13",
+            "Xiaomi MIX Fold 3",
+            "Xiaomi Civi 4 Pro",
+            "REDMI K60 Pro",
+            "REDMI K60 至尊版",
+            "REDMI Turbo 3",
+            "REDMI Note 15R",
+            "REDMI Note 14 Pro+",
+            "REDMI Note 14 Pro",
+            "REDMI Note 14 5G",
+            "REDMI Note 13 Pro+",
+            "REDMI Note 13 Pro",
+            "REDMI Note 13R",
+            "REDMI 15R 5G",
+            "REDMI 14R 5G",
+            "REDMI 14C"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 6S Pro 12.4",
+            "REDMI Pad 2",
+            "REDMI Pad Pro 5G",
+            "REDMI Pad Pro"
+          ]
+        }
+      ]
+    }
+  ]
+}

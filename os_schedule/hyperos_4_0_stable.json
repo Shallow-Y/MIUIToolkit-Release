@@ -1,0 +1,230 @@
+{
+  "id": "hyperos_4_0_stable",
+  "title": "小米澎湃OS 4 正式版",
+  "version": "4.0",
+  "channel": "正式版",
+  "groups": [
+    {
+      "id": "batch_1",
+      "name": "第一批机型",
+      "month": "2026年10月",
+      "note": "从10月15日开启陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 17 Ultra / Xiaomi 17 Ultra 徕卡版",
+            "Xiaomi 17 Pro Max",
+            "Xiaomi 17 Pro",
+            "Xiaomi 17",
+            "REDMI K100 Pro Max",
+            "REDMI K100 Pro",
+            "REDMI K90 Pro Max / REDMI K90 Pro Max 冠军版",
+            "REDMI K90"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 8 Pro",
+            "Xiaomi Pad 8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_2",
+      "name": "第二批机型",
+      "month": "2026年10月",
+      "note": "不晚于10月31日开启陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 17 Max",
+            "Xiaomi 17T Pro",
+            "Xiaomi 17T",
+            "REDMI K90 Max",
+            "REDMI K90 至尊版",
+            "REDMI Turbo 5 Max",
+            "REDMI Turbo 5"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "REDMI K Pad 2"
+          ]
+        },
+        {
+          "name": "电视",
+          "items": [
+            "小米电视S Pro Mini LED 2026系列",
+            "小米电视S Pro Mini LED 2025系列",
+            "小米电视S Mini LED 2026至尊版系列",
+            "小米电视S Mini LED 2026系列"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_3",
+      "name": "第三批机型",
+      "month": "2026年11月",
+      "note": "不晚于11月15日开启陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 15 Ultra / Xiaomi 15 Ultra 双卫星版",
+            "Xiaomi 15S Pro",
+            "Xiaomi 15 Pro",
+            "Xiaomi 15",
+            "Xiaomi MIX Flip 2",
+            "Xiaomi Civi 5 Pro",
+            "REDMI K80 Pro / REDMI K80 Pro 冠军版",
+            "REDMI K80 至尊版",
+            "REDMI K80",
+            "REDMI Turbo 4 Pro / REDMI Turbo 4 Pro 哈利·波特版",
+            "REDMI Turbo 4"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 7 Ultra",
+            "Xiaomi Pad 7S Pro 12.5",
+            "Xiaomi Pad 7 Pro",
+            "Xiaomi Pad 7",
+            "REDMI K Pad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_4",
+      "name": "第四批机型",
+      "month": "2026年11月",
+      "note": "不晚于11月30日开启陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "REDMI Note 17 Pro",
+            "REDMI Note 17",
+            "REDMI Note 15 Pro+",
+            "REDMI Note 15 Pro",
+            "REDMI Note 15"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "REDMI Pad 2 Pro 5G",
+            "REDMI Pad 2 Pro / REDMI Pad 2 Pro 乐学版",
+            "REDMI Pad 2 Pro 哈利·波特版"
+          ]
+        },
+        {
+          "name": "电视",
+          "items": [
+            "小米电视S Mini LED 2025系列",
+            "REDMI 电视 X 2026系列"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_5",
+      "name": "第五批机型",
+      "month": "2026年12月",
+      "note": "2026年12月内开启陆续推送",
+      "categories": [
+        {
+          "name": "手机",
+          "items": [
+            "Xiaomi 14 Ultra / Xiaomi 14 Ultra 钛金属特别版",
+            "Xiaomi 14 Pro / Xiaomi 14 Pro 钛金属特别版",
+            "Xiaomi 14",
+            "Xiaomi 13 Ultra",
+            "Xiaomi 13 Pro",
+            "Xiaomi 13",
+            "Xiaomi MIX Fold 4",
+            "Xiaomi MIX Fold 3",
+            "Xiaomi MIX Flip",
+            "Xiaomi Civi 4 Pro",
+            "REDMI K70 Pro / REDMI K70 Pro 冠军版",
+            "REDMI K70 至尊版 / REDMI K70 至尊冠军版",
+            "REDMI K70",
+            "REDMI K70E",
+            "REDMI K60 至尊版",
+            "REDMI Turbo 3 / REDMI Turbo 3 哈利·波特版",
+            "REDMI Note 15R Pro",
+            "REDMI Note 15R",
+            "REDMI Note 14 Pro+",
+            "REDMI Note 14 Pro",
+            "REDMI Note 14 5G",
+            "REDMI M100",
+            "REDMI R70+ 5G",
+            "REDMI R70 5G",
+            "REDMI 17 5G",
+            "REDMI 15R 5G"
+          ]
+        },
+        {
+          "name": "平板",
+          "items": [
+            "Xiaomi Pad 6S Pro 12.4",
+            "REDMI Pad 2",
+            "REDMI Pad 2 SE 4G",
+            "REDMI Pad 2 SE"
+          ]
+        },
+        {
+          "name": "电视",
+          "items": [
+            "REDMI 智能电视 A Pro 2025系列",
+            "REDMI 智能电视 A 2025系列",
+            "REDMI 显示器 G Pro系列"
+          ]
+        },
+        {
+          "name": "可穿戴",
+          "items": [
+            "Xiaomi Watch 5",
+            "Xiaomi Watch S5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "batch_6",
+      "name": "第六批机型",
+      "month": "2027年1月",
+      "note": "2027年1月内开启陆续推送",
+      "categories": [
+        {
+          "name": "电视",
+          "items": [
+            "小米电视 S Pro Mini LED系列",
+            "小米电视 S Mini LED系列",
+            "REDMI 智能电视 X 2027系列",
+            "REDMI 电视 MAX 2027系列",
+            "REDMI 电视 A Pro 2026系列"
+          ]
+        },
+        {
+          "name": "可穿戴",
+          "items": [
+            "Xiaomi Watch S4 eSIM",
+            "Xiaomi Watch S4 41mm",
+            "Xiaomi Watch S4",
+            "REDMI Watch 6",
+            "小米手环 10 Pro",
+            "小米手环 10"
+          ]
+        }
+      ]
+    }
+  ]
+}
