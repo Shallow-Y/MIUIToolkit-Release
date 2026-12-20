@@ -1,34 +1,28 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "versionName": "2.1.3",
-  "versionCode": 2026121904,
-  "tagName": "v2.1.3",
-  "title": "米柚工具箱 2.1.3 正式版",
+  "versionName": "2.1.4",
+  "versionCode": 2026122005,
+  "tagName": "v2.1.4",
+  "title": "米柚工具箱 2.1.4 正式版",
   "changelog": [
-    "米柚工具箱 2.1.3 正式版更新。本次更新新增「动态」一级页与「拨号指令」「壁纸提取」等工具，并对首页快捷工具的动画与多处界面细节进行了优化。如您在使用中遇到任何问题，欢迎前往「设置→帮助与反馈」提交反馈~",
-    "▍全新动态",
-    "新增 「动态」一级页，包含「官方资讯」「OS公告」「OS推送计划」三个标签",
-    "新增 小米社区帖子详情页，可查看帖子正文、配图与评论，支持热门 / 最新排序与链接跳转",
-    "新增 「OS推送计划」时间表，按分类展示发版计划，点开可查看各批次机型",
-    "▍实用工具",
-    "新增 「拨号指令」工具，列出常用系统拨号指令，点一下即自动填入系统拨号盘",
-    "新增 「壁纸提取」工具，可读取小米系统保存的历史壁纸并保存到相册",
-    "▍体验与优化",
-    "新增 首页快捷工具「一镜到底」转场：点击时从原图标位置放大到页面，返回时缩回图标",
-    "优化 底部弹窗的背景模糊效果",
-    "优化 应用存储占用，下线广告相关服务",
-    "修复 部分场景下异常闪退的问题"
+    "米柚工具箱 2.1.4 正式版更新。本次更新修复了平板端「动态」页面的若干问题，并优化了帖子详情等页面的使用体验。如您在使用中遇到任何问题，欢迎前往「设置→帮助与反馈」提交反馈~",
+    "优化 平板端「官方资讯」「OS公告」帖子详情改为左右分栏：左侧显示帖子正文，右侧显示评论",
+    "优化 「OS推送计划」的加载速度",
+    "修复 平板端「OS推送计划」点击任意时间表闪退的问题",
+    "修复 平板端「OS推送计划」时间表详情打开时先显示加载中的问题",
+    "修复 部分场景下页面异常闪烁的问题",
+    "修复 部分场景下二级页过渡动画显示异常的问题"
   ],
-  "publishedAt": "2026-12-19",
+  "publishedAt": "2026-12-20",
   "downloads": {
     "github": {
-      "releaseUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/tag/v2.1.3",
-      "apkUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/download/v2.1.3/app-release.apk"
+      "releaseUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/tag/v2.1.4",
+      "apkUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/download/v2.1.4/app-release.apk"
     },
     "gitee": {
-      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/tag/v2.1.3",
-      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/download/v2.1.3/app-release.apk"
+      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/tag/v2.1.4",
+      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/download/v2.1.4/app-release.apk"
     }
   }
 }
