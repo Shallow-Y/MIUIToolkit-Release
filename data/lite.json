@@ -1,49 +1,28 @@
 {
   "schemaVersion": 1,
   "channel": "lite",
-  "versionName": "26.11.1.Lite",
-  "versionCode": 2026111401,
-  "tagName": "v26.11.1.Lite",
-  "title": "HyperIntervals Lite",
+  "versionName": "26.12.1",
+  "versionCode": 2026122601,
+  "tagName": "v26.12.1",
+  "title": "HyperIntervals 正式版",
   "changelog": [
-    "HyperIntervals Lite 正式版更新，本次更新重构了应用框架，全面升级用户使用界面。如果您在使用时遇到任何问题，欢迎前往「设置→帮助与反馈」提交反馈~",
-    "",
-    "新增 应用内多语言支持",
-    "新增 高级材质支持选择柔光玻璃或轻透磨砂",
-    "新增 柔性悬浮框架，应用视觉效果全面焕新，内容浏览更沉浸",
-    "优化 规范应用开发使用流程，上线隐私政策与用户引导界面",
-    "优化 二级页面开闭动画流畅性",
-    "修复 特定场景下主页底部导航栏的选择胶囊显示异常的问题"
+    "HyperIntervals 正式版更新，本次更新后 Lite 版将升级为 HyperIntervals 正式版。如果您在使用时遇到任何问题，欢迎前往「设置→帮助与反馈」提交反馈~",
+    "优化 设置页焕新升级，新增全新一镜到底动画",
+    "优化 二级页转场动效，全局增强高斯模糊效果",
+    "优化 下拉菜单与底部弹窗的显示与动画效果（感谢@HaoZai000的开源项目NexioUI)",
+    "优化 「预测性返回动画」开关现在对下拉菜单与底部弹窗同样生效",
+    "优化 下载与更新软件时的使用体验",
+    "修复 部分已知问题"
   ],
-  "changelogImages": [
-    {
-      "url": "https://gitee.com/shallow-y/hyper-intervals-lite-release/raw/master/changelog/v26.11.1/language.webp",
-      "after": 1,
-      "caption": "设置 › 语言",
-      "captionEn": "Settings › App preferences › Language"
-    },
-    {
-      "url": "https://gitee.com/shallow-y/hyper-intervals-lite-release/raw/master/changelog/v26.11.1/glass.webp",
-      "after": 2,
-      "caption": "设置 › 应用偏好设置 › 材质风格",
-      "captionEn": "Settings › App preferences › Material style"
-    },
-    {
-      "url": "https://gitee.com/shallow-y/hyper-intervals-lite-release/raw/master/changelog/v26.11.1/os4.webp",
-      "after": 3,
-      "caption": "",
-      "captionEn": ""
-    }
-  ],
-  "publishedAt": "2026-11-14",
+  "publishedAt": "2026-12-26",
   "downloads": {
     "github": {
-      "releaseUrl": "https://github.com/Shallow-Y/HyperIntervalsLite-Release/releases/tag/v26.11.1.Lite",
-      "apkUrl": "https://github.com/Shallow-Y/HyperIntervalsLite-Release/releases/download/v26.11.1.Lite/app-release.apk"
+      "releaseUrl": "https://github.com/Shallow-Y/HyperIntervalsLite-Release/releases/tag/v26.12.1",
+      "apkUrl": "https://github.com/Shallow-Y/HyperIntervalsLite-Release/releases/download/v26.12.1/app-release.apk"
     },
     "gitee": {
-      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-lite-Release/releases/tag/v26.11.1.Lite",
-      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-lite-Release/releases/download/v26.11.1.Lite/app-release.apk"
+      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-lite-Release/releases/tag/v26.12.1",
+      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-lite-Release/releases/download/v26.12.1/app-release.apk"
     }
   }
 }
