@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-27T08:50:23+00:00",
+  "generatedAt": "2026-12-28T09:50:03+00:00",
   "aer": [
+    {
+      "name": "Xiaomi 18 Pro",
+      "brand": "Xiaomi",
+      "releaseDate": "2026-11",
+      "updateEndDate": "2032-12",
+      "updateFrequency": "Every 90 days",
+      "initialOs": "Android 17",
+      "futureOs": "Android 18,Android 19,Android 20,Android 21,Android 22",
+      "active": true
+    },
+    {
+      "name": "Xiaomi 18 Pro Max",
+      "brand": "Xiaomi",
+      "releaseDate": "2026-11",
+      "updateEndDate": "2032-12",
+      "updateFrequency": "Every 90 days",
+      "initialOs": "Android 17",
+      "futureOs": "Android 18,Android 19,Android 20,Android 21,Android 22",
+      "active": true
+    },
     {
       "name": "REDMI 17C 5G",
       "brand": "REDMI",
