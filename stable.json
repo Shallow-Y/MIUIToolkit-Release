@@ -1,28 +1,40 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "versionName": "2.1.4",
-  "versionCode": 2026122005,
-  "tagName": "v2.1.4",
-  "title": "米柚工具箱 2.1.4 正式版",
+  "versionName": "2.1.5",
+  "versionCode": 2027010101,
+  "tagName": "v2.1.5",
+  "title": "米柚工具箱 2.1.5 正式版",
   "changelog": [
-    "米柚工具箱 2.1.4 正式版更新。本次更新修复了平板端「动态」页面的若干问题，并优化了帖子详情等页面的使用体验。如您在使用中遇到任何问题，欢迎前往「设置→帮助与反馈」提交反馈~",
-    "优化 平板端「官方资讯」「OS公告」帖子详情改为左右分栏：左侧显示帖子正文，右侧显示评论",
-    "优化 「OS推送计划」的加载速度",
-    "修复 平板端「OS推送计划」点击任意时间表闪退的问题",
-    "修复 平板端「OS推送计划」时间表详情打开时先显示加载中的问题",
-    "修复 部分场景下页面异常闪烁的问题",
-    "修复 部分场景下二级页过渡动画显示异常的问题"
+    "米柚工具箱 2.1.5 正式版更新。本次更新新增「NFC 刷卡区域查询」「产品参数查询」「隐藏系统通知」「哔哩哔哩视频下载」等工具，新增应用内下载管理页面，并带来一镜到底动画与多处使用体验优化。如您在使用中遇到任何问题，欢迎前往「设置→帮助与反馈」提交反馈~",
+    "新增 NFC 刷卡区域查询工具，支持查看本机及其他机型的刷卡位置",
+    "新增 产品参数查询工具，更加便捷查看各类手机和平板设备的详细参数",
+    "新增 隐藏系统通知工具，支持一键隐藏各种通知，使你的通知中心更加简洁",
+    "新增 哔哩哔哩视频下载工具，支持扫码登录下载1080P高清视频",
+    "新增 动态帖子支持更多操作，可以分享、复制链接和一键跳转至小米社区",
+    "新增 应用内下载管理页面",
+    "新增 一镜到底动画支持连续打断、并行显示",
+    "优化 更多场景适配一镜到底动画",
+    "优化 禁用系统更新工具的使用逻辑",
+    "优化 图片预览时的缩放体验",
+    "优化 默认主题色支持更改为蓝色",
+    "优化 抖音无水印下载的视频解析逻辑",
+    "优化 部分页面的显示效果",
+    "修复 部分场景下一镜到底动画显示错位的问题",
+    "修复 部分场景下页面显示异常的问题",
+    "修复 部分情况下独立激活配对失败的问题",
+    "修复 部分工具在首页快捷工具中缺失一镜到底动画的问题",
+    "修复 部分抖音图文无法正常解析的问题"
   ],
-  "publishedAt": "2026-12-20",
+  "publishedAt": "2027-01-01",
   "downloads": {
     "github": {
-      "releaseUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/tag/v2.1.4",
-      "apkUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/download/v2.1.4/app-release.apk"
+      "releaseUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/tag/v2.1.5",
+      "apkUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/download/v2.1.5/app-release.apk"
     },
     "gitee": {
-      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/tag/v2.1.4",
-      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/download/v2.1.4/app-release.apk"
+      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/tag/v2.1.5",
+      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/download/v2.1.5/app-release.apk"
     }
   }
 }
