@@ -1,6 +1,31 @@
 {
   "notices": [
     {
+      "id": "2027-01-01-13",
+      "title": "新年快乐",
+      "content": "祝大家新年快乐！",
+      "date": "2027-01-01 00:00:00"
+    },
+    {
+      "id": "2026-12-13-12",
+      "title": "米柚工具箱 现已正式发布！",
+      "content": "HyperIntervals 全面升级为 米柚工具箱\n全新的米柚工具箱将为您带来更沉浸、更高效的工具使用体验\n新版本在澎湃美学的展现上更进一步，全面融入柔光玻璃效果\n欢迎老版本用户及时前往软件更新处升级版本！\n如果遇到任何问题欢迎加入QQ群：1081593216",
+      "date": "2026-12-13 20:06:00",
+      "buttons": [
+        {
+          "text": "前往应用更新",
+          "type": "page",
+          "target": "update_app",
+          "fallback": "设置 › 关于应用 › 应用更新"
+        },
+        {
+          "text": "加入 QQ 群",
+          "type": "url",
+          "target": "https://qm.qq.com/q/p3FAMbRupO"
+        }
+      ]
+    },
+    {
       "id": "2026-10-25-11",
       "title": "HyperIntervals 预览网页发布",
       "content": "HyperIntervals 官方预览网页正式发布。\nGitHub Pages：\nhttps://shallow-y.github.io/HyperIntervals-Release\n国内镜像：\nhttps://hyperintervals-3j532e0.maozi.io\n有任何问题欢迎加入QQ群：1081593216",
