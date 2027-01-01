@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:14:33+00:00",
+  "generatedAt": "2027-01-01T09:47:30+00:00",
   "aer": [
     {
       "name": "Xiaomi 18 Pro",
@@ -609,7 +609,7 @@
       "updateFrequency": "90 Days",
       "initialOs": "Android 13",
       "futureOs": "Android 13,Android 14",
-      "active": true
+      "active": false
     },
     {
       "name": "Redmi 12 5G",
@@ -659,7 +659,7 @@
       "updateFrequency": "90 days",
       "initialOs": "Android 13",
       "futureOs": "Android 14",
-      "active": true
+      "active": false
     },
     {
       "name": "Redmi Note 12 5G",
@@ -669,7 +669,7 @@
       "updateFrequency": "90 Days",
       "initialOs": "Android 12",
       "futureOs": "Android 13，Android 14",
-      "active": true
+      "active": false
     },
     {
       "name": "Redmi Note 12",
@@ -689,7 +689,7 @@
       "updateFrequency": "90 days",
       "initialOs": "Android 12",
       "futureOs": "Android 13,Android 14,Android 15",
-      "active": true
+      "active": false
     },
     {
       "name": "Redmi 12/12R 5G/Note 12R",
@@ -699,7 +699,7 @@
       "updateFrequency": "90 DAYS",
       "initialOs": "Android 13，",
       "futureOs": "Android 14，Android 15",
-      "active": true
+      "active": false
     },
     {
       "name": "Redmi 13C",
@@ -749,7 +749,7 @@
       "updateFrequency": "90 days",
       "initialOs": "Android 12",
       "futureOs": "Android 13,Android 14,Android 15",
-      "active": true
+      "active": false
     },
     {
       "name": "Xiaomi 12 Lite",
@@ -759,7 +759,7 @@
       "updateFrequency": "90 days",
       "initialOs": "Android 12",
       "futureOs": "Android 13,Android 14",
-      "active": true
+      "active": false
     },
     {
       "name": "POCO M5s",
@@ -849,7 +849,7 @@
       "updateFrequency": "90 days",
       "initialOs": "Android 12",
       "futureOs": "Android 13,Android 14,Android 15",
-      "active": true
+      "active": false
     },
     {
       "name": "Redmi Pad",
@@ -3955,7 +3955,7 @@
       "updateFrequency": "",
       "initialOs": "",
       "futureOs": "",
-      "active": true,
+      "active": false,
       "deviceType": "其他"
     },
     {
@@ -3966,7 +3966,7 @@
       "updateFrequency": "",
       "initialOs": "",
       "futureOs": "",
-      "active": true,
+      "active": false,
       "deviceType": "其他"
     },
     {
@@ -4362,7 +4362,7 @@
       "updateFrequency": "",
       "initialOs": "",
       "futureOs": "",
-      "active": true,
+      "active": false,
       "deviceType": "摄像机"
     },
     {
@@ -4395,7 +4395,7 @@
       "updateFrequency": "",
       "initialOs": "",
       "futureOs": "",
-      "active": true,
+      "active": false,
       "deviceType": "摄像机"
     },
     {
@@ -4725,7 +4725,7 @@
       "updateFrequency": "",
       "initialOs": "",
       "futureOs": "",
-      "active": true,
+      "active": false,
       "deviceType": "传感器 & 网关"
     },
     {
@@ -4802,7 +4802,7 @@
       "updateFrequency": "",
       "initialOs": "",
       "futureOs": "",
-      "active": true,
+      "active": false,
       "deviceType": "插座"
     },
     {
