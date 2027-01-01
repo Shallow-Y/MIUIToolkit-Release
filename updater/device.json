@@ -133,7 +133,7 @@
         { "deviceName": "Redmi Note 14 / Note 15R Pro / Note 14 SE / POCO M7 Pro", "deviceCodeName": "beryl", "deviceCode": "OQ" },
         { "deviceName": "Redmi Note 14S", "deviceCodeName": "emerald_r", "deviceCode": "FO" },
         { "deviceName": "Redmi Note 14 Pro 4G", "deviceCodeName": "obsidian", "deviceCode": "OF" },
-        { "deviceName": "Redmi Note 14 Pro / POCO X7", "deviceCodeName": "malachite", "deviceCode": "OO" },
+        { "deviceName": "Redmi Note 14 Pro / POCO X7 / REDMI M100 Pro", "deviceCodeName": "malachite", "deviceCode": "OO" },
         { "deviceName": "Redmi Note 14 Pro+", "deviceCodeName": "amethyst", "deviceCode": "OP" },
         { "deviceName": "Redmi Turbo 3 / POCO F6", "deviceCodeName": "peridot", "deviceCode": "NP" },
         { "deviceName": "REDMI Turbo 4 / POCO X7 Pro", "deviceCodeName": "rodin", "deviceCode": "OJ" },
@@ -183,7 +183,7 @@
         { "deviceName": "REDMI 15C / POCO C85", "deviceCodeName": "dew", "deviceCode": "BN" },
         { "deviceName": "REDMI 15C 5G / REDMI 15R 5G / REDMI R80 5G / REDMI R80m 5G", "deviceCodeName": "tornado", "deviceCode": "PO" },
         { "deviceName": "REDMI 15 4G / POCO M7 4G", "deviceCodeName": "creek", "deviceCode": "BO" },
-        { "deviceName": "Xiaomi Yu7 后排移动控制屏", "deviceCodeName": "konghou", "deviceCode": "BP" },
+        { "deviceName": "Xiaomi YU7 后排移动控制屏", "deviceCodeName": "konghou", "deviceCode": "BP" },
         { "deviceName": "REDMI 15 / Note 15R / POCO M7 Plus / POCO M8s", "deviceCodeName": "spring", "deviceCode": "OU" },
         { "deviceName": "Xiaomi 17", "deviceCodeName": "pudding", "deviceCode": "PC" },
         { "deviceName": "Xiaomi 17 Pro", "deviceCodeName": "pandora", "deviceCode": "BL" },
@@ -204,7 +204,7 @@
         { "deviceName": "REDMI K90 Ultra / REDMI K100", "deviceCodeName": "warsaw", "deviceCode": "HP" },
         { "deviceName": "REDMI 17 / POCO C95 Pro", "deviceCodeName": "leedsa", "deviceCode": "DT" },
         { "deviceName": "REDMI M100 / REDMI 17 5G (Global) / POCO M8x", "deviceCodeName": "steppe", "deviceCode": "AV" },
-        { "deviceName": "REDMI Note 17 / POCO M8 Power", "deviceCodeName": "mist", "deviceCode": "PU" },
+        { "deviceName": "REDMI Note 17 / POCO M8 Power / REDMI Note 18", "deviceCodeName": "mist", "deviceCode": "PU" },
         { "deviceName": "REDMI Note 17 Pro / POCO X8", "deviceCodeName": "iolite", "deviceCode": "DQ" },
         { "deviceName": "REDMI K100 Pro / POCO F9 Pro", "deviceCodeName": "athens", "deviceCode": "PI" },
         { "deviceName": "REDMI K100 Pro Max / POCO F9 Ultra", "deviceCodeName": "songyuan", "deviceCode": "GN" },
@@ -223,7 +223,10 @@
         { "deviceName": "Xiaomi Pad 9 Pro", "deviceCodeName": "shuntian", "deviceCode": "FP" },
         { "deviceName": "Xiaomi 18 Pro", "deviceCodeName": "hongkong", "deviceCode": "FR" },
         { "deviceName": "Xiaomi 18 Pro Max", "deviceCodeName": "madrid", "deviceCode": "EO" },
-        { "deviceName": "POCO X8s", "deviceCodeName": "darwin", "deviceCode": "ET" }
+        { "deviceName": "Xiaomi 18", "deviceCodeName": "venice", "deviceCode": "EQ" },
+        { "deviceName": "POCO X8s", "deviceCodeName": "darwin", "deviceCode": "ET" },
+        { "deviceName": "REDMI Note 18 Pro", "deviceCodeName": "zadar", "deviceCode": "HU" },
+        { "deviceName": "REDMI Note 18 Pro Max", "deviceCodeName": "canberra", "deviceCode": "DU" }
     ],
-    "version": "26.12.7"
+    "version": "26.12.22"
 }
