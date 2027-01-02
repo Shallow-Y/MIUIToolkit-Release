@@ -1,29 +1,23 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "versionName": "26.11.Beta2",
-  "versionCode": 2026110702,
-  "tagName": "v26.11.Beta2",
-  "title": "HyperIntervals Beta",
+  "versionName": "2.1.Beta1",
+  "versionCode": 2027010202,
+  "tagName": "v2.1.Beta1",
+  "title": "米柚工具箱 Beta",
   "changelog": [
-    "HyperIntervals Beta版更新，本次更新带来了应用多语言支持，同时还对Beta1中存在的问题进行了优化。如果您在使用时遇到任何问题，欢迎前往「设置→帮助与反馈」提交反馈~",
-    "",
-    "新增 应用内多语言支持",
-    "优化 更多场景适配柔光玻璃材质效果",
-    "优化 平板设备下主页筛选以及更多场景的弹窗显示效果",
-    "修复 当设备存在多份日志时，进入管理日志页列表会默认位于最底部的问题",
-    "修复 管理日志以及手机备份管理等二级页中选项弹窗显示错位的问题",
-    "修复 部分场景下弹窗模糊采样异常的问题"
+    "优化应用稳定性",
+    "提升应用流畅度"
   ],
-  "publishedAt": "2026-11-07",
+  "publishedAt": "2027-01-02",
   "downloads": {
     "github": {
-      "releaseUrl": "https://github.com/Shallow-Y/HyperIntervals-Release/releases/tag/v26.11.Beta2",
-      "apkUrl": "https://github.com/Shallow-Y/HyperIntervals-Release/releases/download/v26.11.Beta2/app-release.apk"
+      "releaseUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/tag/v2.1.Beta1",
+      "apkUrl": "https://github.com/Shallow-Y/MIUIToolkit-Release/releases/download/v2.1.Beta1/app-release.apk"
     },
     "gitee": {
-      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/tag/v26.11.Beta2",
-      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/download/v26.11.Beta2/app-release.apk"
+      "releaseUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/tag/v2.1.Beta1",
+      "apkUrl": "https://gitee.com/shallow-y/hyper-intervals-release/releases/download/v2.1.Beta1/app-release.apk"
     }
   }
 }
